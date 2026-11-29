@@ -21,393 +21,393 @@ http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-卫生健康 ❶ (Zdravie a životný štýl)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❶ (Zdravie a životný štýl)
 http://38.75.136.137:98/gslb/dsdqbv/wsjk.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
 http://69.30.245.50/live/wsjk.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-13 新闻 ❶ (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-13 新闻 ❷ (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❷ (Správy)
 http://74.91.26.218:82/live/cctv13hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-9 纪录 ❶ (Dokumentárny)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❶ (Dokumentárny)
 http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-9 纪录 ❷ (Dokumentárny)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❷ (Dokumentárny)
 http://74.91.26.218:82/live/cctv9hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-10 科教 ❶ (Veda a vzdelávanie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-10 科教 ❶ (Veda a vzdelávanie)
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-10 科教 ❷ (Veda a vzdelávanie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-10 科教 ❷ (Veda a vzdelávanie)
 http://74.91.26.218:82/live/cctv10hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-17 农业农村 ❶ (Poľnohospodárstvo a vidiek)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-17 农业农村 ❶ (Poľnohospodárstvo a vidiek)
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-17 农业农村 ❷ (Poľnohospodárstvo a vidiek)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-17 农业农村 ❷ (Poľnohospodárstvo a vidiek)
 http://74.91.26.218:82/live/cctv17hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-12 社会与法 ❶ (Spoločnosť a právo)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-12 社会与法 ❶ (Spoločnosť a právo)
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-12 社会与法 ❷ (Spoločnosť a právo)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-12 社会与法 ❷ (Spoločnosť a právo)
 http://74.91.26.218:82/live/cctv12hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Beijing TV 北京卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Beijing TV 北京卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",Beijing TV 北京卫视 ❸
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Beijing TV 北京卫视 ❸
 http://69.30.245.50/live/bjwshd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Zhejiang TV 浙江卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Zhejiang TV 浙江卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/zjwshd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",Zhejiang TV 浙江卫视 ❸
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Zhejiang TV 浙江卫视 ❸
 http://69.30.245.50/live/zjwshd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Zhejiang Qingtian TV 浙江青田电视台 ◯
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Zhejiang Qingtian TV 浙江青田电视台 ◯
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-世界地理 ❶ (Svetová geografia)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-世界地理 ❶ (Svetová geografia)
 http://38.75.136.137:98/gslb/dsdqbv/sjdl.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-世界地理 ❸ (Svetová geografia)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-世界地理 ❸ (Svetová geografia)
 http://69.30.245.50/live/sjdl.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-央视文化精品 ❶ (Kultúra a dokumenty)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-央视文化精品 ❶ (Kultúra a dokumenty)
 http://38.75.136.137:98/gslb/dsdqbv/ysjp.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-央视文化精品 ❸ (Kultúra a dokumenty)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-央视文化精品 ❸ (Kultúra a dokumenty)
 http://69.30.245.50/live/ysjp.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-女性时尚 ❶ (Dámska móda)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-女性时尚 ❶ (Dámska móda)
 http://38.75.136.137:98/gslb/dsdqbv/nxss.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-女性时尚 ❸ (Dámska móda)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-女性时尚 ❸ (Dámska móda)
 http://69.30.245.50/live/nxss.m3u8
 
 
-#EXTINF:-1 group-title="1 - Čínske",███████████████████████████
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",███████████████████████████
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-1 综合 ❶ (Všeobecný)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-1 综合 ❶ (Všeobecný)
 http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-1 综合 ❷ (Všeobecný)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-1 综合 ❷ (Všeobecný)
 http://74.91.26.218:82/live/cctv1hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-2 财经 ❶ (Ekonomika)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-2 财经 ❶ (Ekonomika)
 http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-2 财经 ❷ (Ekonomika)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-2 财经 ❷ (Ekonomika)
 http://74.91.26.218:82/live/cctv2hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-3 综艺 ❶ (Zábava)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-3 综艺 ❶ (Zábava)
 http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-3 综艺 ❷ (Zábava)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-3 综艺 ❷ (Zábava)
 http://74.91.26.218:82/live/cctv3hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-4 Europe 中文国际欧洲版 ◯ (Čínsky medzinárodný)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-4 Europe 中文国际欧洲版 ◯ (Čínsky medzinárodný)
 https://dash4.antik.sk/live/test_cctv_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-4 Asia 中文国际亚洲版 ❶ (Čínsky medzinárodný)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-4 Asia 中文国际亚洲版 ❶ (Čínsky medzinárodný)
 http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-4 Asia 中文国际亚洲版 ❷ (Čínsky medzinárodný)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-4 Asia 中文国际亚洲版 ❷ (Čínsky medzinárodný)
 http://74.91.26.218:82/live/cctv4hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-4K 央视4K ❶ (Filmy | šport | dokumenty)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-4K 央视4K ❶ (Filmy | šport | dokumenty)
 http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-5 体育 ❶ (Šport)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-5 体育 ❶ (Šport)
 http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-5 体育 ❸ (Šport)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-5 体育 ❸ (Šport)
 http://69.30.245.50/live/cctv5hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-5+ 体育赛事 ❶ (Športové prenosy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-5+ 体育赛事 ❶ (Športové prenosy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-6 电影 ❶ (Filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-6 电影 ❶ (Filmy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-6 电影 ❸ (Filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-6 电影 ❸ (Filmy)
 http://69.30.245.50/live/cctv6.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-7 国防军事 ❶ (Obrana a armáda)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-7 国防军事 ❶ (Obrana a armáda)
 http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-7 国防军事 ❷ (Obrana a armáda)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-7 国防军事 ❷ (Obrana a armáda)
 http://74.91.26.218:82/live/cctv7hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-8 电视剧 ❶ (Seriály)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-8 电视剧 ❶ (Seriály)
 http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-8 电视剧 ❷ (Seriály)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-8 电视剧 ❷ (Seriály)
 http://74.91.26.218:82/live/cctv8hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-9 纪录 ❶ (Dokumentárny)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❶ (Dokumentárny)
 http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-9 纪录 ❷ (Dokumentárny)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❷ (Dokumentárny)
 http://74.91.26.218:82/live/cctv9hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-10 科教 ❶ (Veda a vzdelávanie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-10 科教 ❶ (Veda a vzdelávanie)
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-10 科教 ❷ (Veda a vzdelávanie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-10 科教 ❷ (Veda a vzdelávanie)
 http://74.91.26.218:82/live/cctv10hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-11 戏曲 ❶ (Čínska opera a divadlo)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-11 戏曲 ❶ (Čínska opera a divadlo)
 http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-11 戏曲 ❷ (Čínska opera a divadlo)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-11 戏曲 ❷ (Čínska opera a divadlo)
 http://74.91.26.218:82/live/cctv11hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-12 社会与法 ❶ (Spoločnosť a právo)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-12 社会与法 ❶ (Spoločnosť a právo)
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-12 社会与法 ❷ (Spoločnosť a právo)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-12 社会与法 ❷ (Spoločnosť a právo)
 http://74.91.26.218:82/live/cctv12hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-13 新闻 ❶ (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-13 新闻 ❷ (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❷ (Správy)
 http://74.91.26.218:82/live/cctv13hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-14 少儿 ❶ (Detský)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-14 少儿 ❶ (Detský)
 http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-14 少儿 ❷ (Detský)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-14 少儿 ❷ (Detský)
 http://74.91.26.218:82/live/cctv14hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-15 音乐 ❶ (Hudba)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-15 音乐 ❶ (Hudba)
 http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-15 音乐 ❷ (Hudba)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-15 音乐 ❷ (Hudba)
 http://74.91.26.218:82/live/cctv15hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-16 奥林匹克 ❶ (Olympijský šport)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-16 奥林匹克 ❶ (Olympijský šport)
 http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-16 奥林匹克 ❸ (Olympijský šport)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-16 奥林匹克 ❸ (Olympijský šport)
 http://69.30.245.50/live/cctv16hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-17 农业农村 ❶ (Poľnohospodárstvo a vidiek)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-17 农业农村 ❶ (Poľnohospodárstvo a vidiek)
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-17 农业农村 ❷ (Poľnohospodárstvo a vidiek)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-17 农业农村 ❷ (Poľnohospodárstvo a vidiek)
 http://74.91.26.218:82/live/cctv17hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-卫生健康 ❶ (Zdravie a životný štýl)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❶ (Zdravie a životný štýl)
 http://38.75.136.137:98/gslb/dsdqbv/wsjk.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
 http://69.30.245.50/live/wsjk.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-世界地理 ❶ (Svetová geografia)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-世界地理 ❶ (Svetová geografia)
 http://38.75.136.137:98/gslb/dsdqbv/sjdl.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-世界地理 ❸ (Svetová geografia)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-世界地理 ❸ (Svetová geografia)
 http://69.30.245.50/live/sjdl.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-央视文化精品 ❶ (Kultúra a dokumenty)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-央视文化精品 ❶ (Kultúra a dokumenty)
 http://38.75.136.137:98/gslb/dsdqbv/ysjp.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-央视文化精品 ❸ (Kultúra a dokumenty)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-央视文化精品 ❸ (Kultúra a dokumenty)
 http://69.30.245.50/live/ysjp.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-老故事 ❶ (Historické dokumenty)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-老故事 ❶ (Historické dokumenty)
 http://38.75.136.137:98/gslb/dsdqbv/lgs.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-兵器科技 ❶ (Zbrane a technológie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-兵器科技 ❶ (Zbrane a technológie)
 http://38.75.136.137:98/gslb/dsdqbv/gfjs.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-女性时尚 ❶ (Dámska móda)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-女性时尚 ❶ (Dámska móda)
 http://38.75.136.137:98/gslb/dsdqbv/nxss.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",CCTV-女性时尚 ❸ (Dámska móda)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-女性时尚 ❸ (Dámska móda)
 http://69.30.245.50/live/nxss.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-怀旧剧场 ❶ (Klasické filmy a seriály)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-怀旧剧场 ❶ (Klasické filmy a seriály)
 http://38.75.136.137:98/gslb/dsdqbv/hjjc.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-风云剧场 ❶ (Filmy a seriály)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-风云剧场 ❶ (Filmy a seriály)
 http://38.75.136.137:98/gslb/dsdqbv/fyjc.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-第一剧场 ❶ (Prémiové filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-第一剧场 ❶ (Prémiové filmy)
 http://38.75.136.137:98/gslb/dsdqbv/dyjc.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-风云音乐 ❶ (Hudba)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-风云音乐 ❶ (Hudba)
 http://38.75.136.137:98/gslb/dsdqbv/fyyy.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-央视台球 ❶ (Biliard)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-央视台球 ❶ (Biliard)
 http://38.75.136.137:98/gslb/dsdqbv/ystq.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-高尔夫网球 ❶ (Golf a tenis)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-高尔夫网球 ❶ (Golf a tenis)
 http://38.75.136.137:98/gslb/dsdqbv/gefwq.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CCTV-风云足球 ❶ (Futbal)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-风云足球 ❶ (Futbal)
 http://38.75.136.137:98/gslb/dsdqbv/fyzq.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CETV-1 中国教育1 ❶ (Všeobecné vzdelávanie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CETV-1 中国教育1 ❶ (Všeobecné vzdelávanie)
 http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CETV-2 中国教育2 ❶ (Vzdelávanie na diaľku)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CETV-2 中国教育2 ❶ (Vzdelávanie na diaľku)
 http://38.75.136.137:98/gslb/dsdqbv/cetv2.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CETV-3 中国教育3 ❶ (Vzdelávanie Peking)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CETV-3 中国教育3 ❶ (Vzdelávanie Peking)
 http://38.75.136.137:98/gslb/dsdqbv/cetv3.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CETV-4 中国教育4 ❶ (Odborné vzdelávanie)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CETV-4 中国教育4 ❶ (Odborné vzdelávanie)
 http://38.75.136.137:98/gslb/dsdqbv/cetv4.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CHC家庭影院 ❶ (CHC Domáce kino)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CHC家庭影院 ❶ (CHC Domáce kino)
 http://38.75.136.137:98/gslb/dsdqbv/chcjt.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CHC动作电影 ❶ (CHC Akčné filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CHC动作电影 ❶ (CHC Akčné filmy)
 http://38.75.136.137:98/gslb/dsdqbv/chcdz.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CHC影迷电影 ❶ (CHC Filmy pre filmových fanúšikov)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CHC影迷电影 ❶ (CHC Filmy pre filmových fanúšikov)
 http://38.75.136.137:98/gslb/dsdqbv/chchd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",优漫卡通 ❶ (Youman Kreslené filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",优漫卡通 ❶ (Youman Kreslené filmy)
 http://38.75.136.137:98/gslb/dsdqbv/ymkt.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",███████████████████████████
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",███████████████████████████
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 group-title="1 - Čínske",Beijing TV 北京卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Beijing TV 北京卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",Beijing TV 北京卫视 ❸
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Beijing TV 北京卫视 ❸
 http://69.30.245.50/live/bjwshd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Zhejiang TV 浙江卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Zhejiang TV 浙江卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/zjwshd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske",Zhejiang TV 浙江卫视 ❸
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Zhejiang TV 浙江卫视 ❸
 http://69.30.245.50/live/zjwshd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Zhejiang Qingtian TV 浙江青田电视台 ◯
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Zhejiang Qingtian TV 浙江青田电视台 ◯
 http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Hunan TV 湖南卫视 ❸
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hunan TV 湖南卫视 ❸
 http://69.30.245.50/live/hnwshd.m3u8
-#EXTINF:-1 group-title="1 - Čínske",Hunan TV 湖南卫视 ◯
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hunan TV 湖南卫视 ◯
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Jiangsu TV 江苏卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Jiangsu TV 江苏卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Shanghai Dragon TV 上海东方卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Shanghai Dragon TV 上海东方卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Guangdong TV 广东卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Guangdong TV 广东卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/gdwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Shenzhen TV 深圳卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Shenzhen TV 深圳卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/szwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Shandong TV 山东卫视 ❶
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Shandong TV 山东卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",███████████████████████████
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",███████████████████████████
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 group-title="1 - Čínske",Anhui TV 安徽卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Anhui TV 安徽卫视
 http://38.75.136.137:98/gslb/dsdqbv/ahwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Bingtuan TV 兵团卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Bingtuan TV 兵团卫视
 http://38.75.136.137:98/gslb/dsdqbv/btws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Chongqing TV 重庆卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Chongqing TV 重庆卫视
 http://38.75.136.137:98/gslb/dsdqbv/cqwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Gansu TV 甘肃卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Gansu TV 甘肃卫视
 http://38.75.136.137:98/gslb/dsdqbv/gswshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Greater Bay Area TV 大湾区卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Greater Bay Area TV 大湾区卫视
 http://38.75.136.137:98/gslb/dsdqbv/nfws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Guangxi TV 广西卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Guangxi TV 广西卫视
 http://38.75.136.137:98/gslb/dsdqbv/gxwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Guizhou TV 贵州卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Guizhou TV 贵州卫视
 http://38.75.136.137:98/gslb/dsdqbv/gzwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Hainan TV 海南卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hainan TV 海南卫视
 http://207.56.13.146:81/cdnlive/lyws.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Harbin Comprehensive News Channel 哈尔滨新闻综合频道 (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Harbin Comprehensive News Channel 哈尔滨新闻综合频道 (Správy)
 https://stream.hrbtv.net/xwzh/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Harbin Movie Channel 哈尔滨影视频道 (Filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Harbin Movie Channel 哈尔滨影视频道 (Filmy)
 https://stream.hrbtv.net/yspd/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Hebei TV 河北卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hebei TV 河北卫视
 http://38.75.136.137:98/gslb/dsdqbv/hewshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Heilongjiang TV 黑龙江卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Heilongjiang TV 黑龙江卫视
 http://38.75.136.137:98/gslb/dsdqbv/hljwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Henan TV 河南卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Henan TV 河南卫视
 http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Hubei TV 湖北卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hubei TV 湖北卫视
 http://38.75.136.137:98/gslb/dsdqbv/hbwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Inner Mongolia TV 内蒙古卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Inner Mongolia TV 内蒙古卫视
 http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Jiangxi TV 江西卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Jiangxi TV 江西卫视
 http://38.75.136.137:98/gslb/dsdqbv/jxwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Jilin TV 吉林卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Jilin TV 吉林卫视
 http://38.75.136.137:98/gslb/dsdqbv/jlwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Liaoning TV 辽宁卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Liaoning TV 辽宁卫视
 http://38.75.136.137:98/gslb/dsdqbv/lnwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Ningxia TV 宁夏卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Ningxia TV 宁夏卫视
 http://38.75.136.137:98/gslb/dsdqbv/nxws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Qinghai TV 青海卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Qinghai TV 青海卫视
 http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Sansha TV 三沙卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Sansha TV 三沙卫视
 http://38.75.136.137:98/gslb/dsdqbv/ssws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Shaanxi TV 陕西卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Shaanxi TV 陕西卫视
 http://38.75.136.137:98/gslb/dsdqbv/snwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Shanxi TV 山西卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Shanxi TV 山西卫视
 http://38.75.136.137:98/gslb/dsdqbv/sxwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Sichuan TV 四川卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Sichuan TV 四川卫视
 http://38.75.136.137:98/gslb/dsdqbv/scwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Southeast TV 东南卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Southeast TV 东南卫视
 http://38.75.136.137:98/gslb/dsdqbv/dnwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Tianjin TV 天津卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Tianjin TV 天津卫视
 http://38.75.136.137:98/gslb/dsdqbv/tjwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Tibet TV 西藏卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Tibet TV 西藏卫视
 http://38.75.136.137:98/gslb/dsdqbv/xzws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Xiamen TV 厦门卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Xiamen TV 厦门卫视
 http://38.75.136.137:98/gslb/dsdqbv/xmws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Xinjiang TV 新疆卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Xinjiang TV 新疆卫视
 http://38.75.136.137:98/gslb/dsdqbv/xjws.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",Yunnan TV 云南卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Yunnan TV 云南卫视
 http://38.75.136.137:98/gslb/dsdqbv/ynwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN Documentary
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN Documentary
 https://dash4.antik.sk/live/test_cgtn_doc/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN English
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN English
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN English (Alt.)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN English (Alt.)
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN Russian
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN Russian
 https://dash4.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN Spanish
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN Spanish
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN French
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN French
 https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN Arabic
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN Arabic
 https://dash4.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",CGTN Global Biz 环球财经 (Ekonomika)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN Global Biz 环球财经 (Ekonomika)
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index_6.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",China Travel 中国旅游 (Cestovanie po Číne)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",China Travel 中国旅游 (Cestovanie po Číne)
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",Discovering China 发现中国 (Objavovanie Číny)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Discovering China 发现中国 (Objavovanie Číny)
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index_5.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske",TV BRICS Chinese 金砖电视台
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",TV BRICS Chinese 金砖电视台
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 
 
@@ -485,6 +485,9 @@ http://88.212.15.30/live/test_joj_svet/playlist.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",JOJ Šport
 http://88.212.15.30/live/test_joj_sport_hd_hevc/playlist.m3u8
+
+#EXTINF:-1 group-title="2 - Slovenské",JOJ Šport 2
+http://88.212.15.30/live/joj_sport_2_avc/index.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",TV Lux
 https://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8
@@ -604,6 +607,8 @@ http://88.212.15.30/live/test_cinemax2_hd_hevc/playlist.m3u8
 http://88.212.15.30/live/test_cnn_pirma_news/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Crime and Investigation
 http://88.212.15.30/live/test_cai_hevc/playlist.m3u8
+#EXTINF:-1 group-title="3 - České",CS Film
+http://88.212.15.93/live/test_cs_film_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",CS History
 http://88.212.15.30/live/test_cs_history_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",CS Mystery
@@ -720,8 +725,6 @@ http://185.188.188.237:5000/live/novasport3/playlist.m3u8
 http://185.188.188.237:5000/live/novasport4/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Nova Sport 5
 http://185.188.188.237:5000/live/novasport5/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 6 ❌
-http://193.33.39.108:8088/novasport6/index.m3u8
 #EXTINF:-1 group-title="3 - České",Óčko
 http://88.212.15.30/live/test_ocko/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Óčko Black
@@ -788,8 +791,6 @@ http://88.212.15.30/live/test_home_hevc/playlist.m3u8
 http://88.212.15.30/live/test_sport1_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Sport 2
 http://88.212.15.30/live/test_sport_2/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Sporty TV
-https://dash4.antik.sk/live/sporty_tv/index.m3u8
 #EXTINF:-1 group-title="3 - České",TLC
 http://88.212.15.30/live/test_tlc_1200_atk/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Travel Channel
@@ -850,8 +851,6 @@ https://kukaj.profi-net.sk/live/BOCIANY_SMRECANY.stream/playlist.m3u8
 https://kukaj.profi-net.sk/live/BOCIANY_DOLNYSTAL.stream/playlist.m3u8
 #EXTINF:-1 group-title="4 - Kamery",Bociany: Partizánska Ľupča
 https://kukaj.profi-net.sk/live/BOCIANY_LUPCA.stream/playlist.m3u8
-#EXTINF:-1 group-title="4 - Kamery",Bociany: Spišské Bystré
-https://kukaj.profi-net.sk/live/BOCIANY_SPISSKEBYSTRE.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="4 - Kamery",Kŕmidlo Likavka
 https://kukaj.profi-net.sk/live/BUDKALIKAVKA.stream/playlist.m3u8
@@ -862,8 +861,6 @@ https://kukaj.profi-net.sk/live/DRAVCE_KRMIDLO.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="4 - Kamery",Nízke Tatry: Kamzíky 
 https://kukaj.profi-net.sk/live/KAMZIKY.stream/playlist.m3u8
-#EXTINF:-1 group-title="4 - Kamery",Les: Medvede 
-https://kukaj.profi-net.sk/live/LES_MACO.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="4 - Kamery",Štrbské Pleso Jazero
 https://stream.profi-net.sk/strba/VYHLAD_JAZERO.stream/playlist.m3u8
@@ -1263,12 +1260,6 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 group-title="Španielske",CGTN Spanish | China
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Španielske",AXN
-http://90.170.214.40:9700/stream/avatel/axn/master.m3u8
-
-#EXTINF:-1 group-title="Španielske",Comedy Central
-http://90.170.214.40:9700/stream/avatel/comedycentral/master.m3u8
-
 
 
 # Španielske latinskoamerické kanály
@@ -1491,10 +1482,10 @@ https://test02.mdn.ors.at/orf/orf2/qxa/manifest.m3u8
 http://88.212.15.30/live/test_orf_zwei_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Rakúske",ORF 3
-https://test07.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
+https://test16.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
 
 #EXTINF:-1 group-title="Rakúske",ORF Sport
-https://test07.mdn.ors.at/orf/orfs/qxb/manifest.m3u8
+https://test16.mdn.ors.at/orf/orfs/qxb/manifest.m3u8
 
 #EXTINF:-1 group-title="Rakúske",RTV
 http://iptv.rtv-ooe.at/stream.m3u8
@@ -1518,38 +1509,14 @@ http://90.183.52.46:4000/play/a04b/index.m3u8
 #EXTINF:-1 group-title="Angličtina",Newsmax TV | USA
 https://dash4.antik.sk/live/test_newsmax_avc/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",CNBC | USA
-http://176.65.153.4:4007/play/a072/index.m3u8
-
 #EXTINF:-1 group-title="Angličtina",Sky News | UK
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 
 #EXTINF:-1 group-title="Angličtina",BBC News | UK
 https://dash4.antik.sk/live/test_bbc_world/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",BBC News | UK (Alt.)
-http://176.65.153.4:4002/play/a06i/index.m3u8
-
 #EXTINF:-1 group-title="Angličtina",BBC First | UK
 http://88.212.15.30/live/bbc_first/index.m3u8
-
-#EXTINF:-1 group-title="Angličtina",BBC One | UK
-http://176.65.153.4:4001/play/a08e/index.m3u8
-
-#EXTINF:-1 group-title="Angličtina",BBC Two | UK
-http://176.65.153.4:4001/play/a08m/index.m3u8
-
-#EXTINF:-1 group-title="Angličtina",BBC CBBC | UK
-http://176.65.153.4:4001/play/a08p/index.m3u8
-
-#EXTINF:-1 group-title="Angličtina",BBC CBeebies | UK
-http://176.65.153.4:4001/play/a08g/index.m3u8
-
-#EXTINF:-1 group-title="Angličtina",Channel 4 | UK
-http://176.65.153.4:4007/play/a074/index.m3u8
-
-#EXTINF:-1 group-title="Angličtina",DMAX | UK
-http://176.65.153.4:4007/play/a06r/index.m3u8
 
 #EXTINF:-1 group-title="Angličtina",Euronews | France
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
@@ -1567,7 +1534,7 @@ https://dash4.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 
 #EXTINF:-1 group-title="Angličtina",Al Jazeera English | Qatar (Alt.)
-http://stream.mcquack.net/131/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
 
 #EXTINF:-1 group-title="Angličtina",NHK World Japan | Japan
 https://dash4.antik.sk/live/test_nhk/playlist.m3u8
@@ -1605,9 +1572,6 @@ https://dash4.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 group-title="Angličtina",Real Madrid TV
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
 
-#EXTINF:-1 group-title="Angličtina",GTTV
-https://stream.ostv.sk/GTTV/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 group-title="Angličtina",SuperYacht TV
 https://dash4.antik.sk/live/test_superyacht/playlist.m3u8
 
@@ -1631,7 +1595,7 @@ https://dash4.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 
 #EXTINF:-1 group-title="Kazachstan",Qazaqstan
-http://stream.mcquack.net/71/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 group-title="Kazachstan",Abai TV
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
@@ -1649,22 +1613,12 @@ https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 
 # UKRAJINSKÉ
 
-#EXTINF:-1 group-title="Ukrajinské",1+1 Україна
-http://stream.mcquack.net/219/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",ICTV
-http://stream.mcquack.net/158/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",СТБ
-http://stream.mcquack.net/156/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",Новий канал
-http://stream.mcquack.net/157/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",Інтер
-http://stream.mcquack.net/174/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",ТЕТ
-http://stream.mcquack.net/338/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",2+2
-http://stream.mcquack.net/173/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+#EXTINF:-1 group-title="Ukrajinské",1+1 Марафон
+https://dash4.antik.sk/live/1plus1_marathon/playlist.m3u8
 #EXTINF:-1 group-title="Ukrajinské",24 Канал
-https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
+https://streamvideol1.luxnet.ua/news24/livenews_1080p/index.m3u8
+#EXTINF:-1 group-title="Ukrajinské",Перший
+https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 group-title="Ukrajinské",5 канал
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 #EXTINF:-1 group-title="Ukrajinské",Еспресо
@@ -1673,32 +1627,30 @@ https://dash4.antik.sk/live/test_espresso/playlist.m3u8
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 group-title="Ukrajinské",ДІМ
 https://dash4.antik.sk/live/telekanal_dim/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",Перший
-https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
-#EXTINF:-1 group-title="Ukrajinské",1+1 Марафон
-https://dash4.antik.sk/live/1plus1_marathon/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",Рада
-http://stream.mcquack.net/382/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 #EXTINF:-1 group-title="Ukrajinské",Настоящее Время
 https://dash4.antik.sk/live/test_current_time_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",Квартал TV
-https://dash4.antik.sk/live/kvartal_tv/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",М1
-http://stream.mcquack.net/218/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-#EXTINF:-1 group-title="Ukrajinské",FilmUA Drama
-https://dash4.antik.sk/live/test_film_drama_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",FilmUA Live
-https://dash4.antik.sk/live/test_film_life_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",Дача
-https://dash4.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",Рибалка
-https://dash4.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Ukrajinské",36.6 TV
-https://dash4.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Ukrajinské",Армія TV
 https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
+
+#EXTINF:-1 group-title="Ukrajinské",Квартал TV
+https://dash4.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1 group-title="Ukrajinské",1+1 International
 https://dash4.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Ukrajinské",Kus-Kus
+https://dash4.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
+
+#EXTINF:-1 group-title="Ukrajinské",Star Cinema
+https://dash4.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Ukrajinské",FilmUA Drama
+https://dash4.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+
+#EXTINF:-1 group-title="Ukrajinské",Дача
+https://dash4.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Ukrajinské",36.6 TV
+https://dash4.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
+
+#EXTINF:-1 group-title="Ukrajinské",Рибалка
+https://dash4.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 
 
 
@@ -1807,11 +1759,14 @@ https://dash4.antik.sk/live/test_tvp_polonia/playlist.m3u8
 #EXTINF:-1 group-title="RÔZNE 1",Arménsko: Armenia 1 TV
 https://dash4.antik.sk/live/test_armenia/playlist.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Arabský: Al Jazeera
+#EXTINF:-1 group-title="RÔZNE 1",Arabský: Al Jazeera Arabic | Qatar
 https://dash4.antik.sk/live/test_aljazeera/playlist.m3u8
 
+#EXTINF:-1 group-title="RÔZNE 1",Arabský: Al Jazeera Arabic | Qatar (Alt.)
+https://live-hls-apps-aja.getaj.net/AJA/01.m3u8
+
 #EXTINF:-1 group-title="RÔZNE 1",Arabský: BBC Arabic
-http://90.183.52.46:4000/play/a04t/index.m3u8
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/t=3840/v=pv14/b=5070016/main.m3u8
 
 #EXTINF:-1 group-title="RÔZNE 1",Balkánsky: Kitchen TV
 https://dash4.antik.sk/live/test_kitchen_tv/playlist.m3u8
@@ -1987,9 +1942,6 @@ https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 #EXTINF:-1 tvg-id="kultura" group-title="Ruské federálne",Россия К
 https://raw.githubusercontent.com/pptelevizor2025/ZZZ-Rossiya-K/main/Rossiya-K.m3u8
 
-#EXTINF:-1 tvg-id="kultura" group-title="Ruské federálne",Россия К (Alt.)
-http://stream.mcquack.net/229/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
 #EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал
 http://cdntv.online/hls/k9nmfxjv5wyr/29.m3u8
 
@@ -2015,10 +1967,10 @@ https://cdn.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
 https://cdn.ntv.ru/ntv-msk/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="sts" group-title="Ruské federálne",СТС
-http://stream.mcquack.net/138/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1061.m3u8
 
 #EXTINF:-1 tvg-id="tnt" group-title="Ruské federálne",ТНТ
-http://stream.mcquack.net/135/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/390.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",РЕН ТВ
 http://185.23.80.23:8080/REN/index.m3u8
@@ -2042,16 +1994,16 @@ http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8?filter.tracks=v1v2v3a1
 
 #EXTINF:-1 tvg-id="piatnica" group-title="Ruské federálne",Пятница!
-http://stream.mcquack.net/181/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/35.m3u8
 
 #EXTINF:-1 tvg-id="super" group-title="Ruské federálne",Суббота!
-http://stream.mcquack.net/269/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/474.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Домашний
-http://stream.mcquack.net/227/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/2077.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",ТВ-3
-http://stream.mcquack.net/136/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1036.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Че!
 https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/tracks-v1a1l1/mono.ts.m3u8
@@ -2060,22 +2012,22 @@ https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/tracks-v1a1l1/mono.ts.m3u8
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 
 #EXTINF:-1 tvg-id="karusel" group-title="Ruské federálne",Карусель (Alt.)
-http://stream.mcquack.net/120/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/8.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Солнце
-http://stream.mcquack.net/118/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/143.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч!
-http://stream.mcquack.net/169/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/48.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч! Игра
-http://stream.mcquack.net/188/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/383.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч! Страна
-http://stream.mcquack.net/143/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/54.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч! Боец
-http://stream.mcquack.net/112/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/50.m3u8
 
 
 
@@ -2275,31 +2227,34 @@ https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Cinema
-http://stream.mcquack.net/423/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1992.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Premiere
-http://stream.mcquack.net/424/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1989.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Comedy
-http://stream.mcquack.net/426/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1990.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Family
-http://stream.mcquack.net/427/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1988.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Rating
-http://stream.mcquack.net/422/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1987.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh VHS
-http://stream.mcquack.net/428/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1986.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Fantastic
-http://stream.mcquack.net/429/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1985.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Series
-http://stream.mcquack.net/430/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1984.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Horror
-http://stream.mcquack.net/431/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1993.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Adventure
-http://stream.mcquack.net/432/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1994.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Romantic
-http://stream.mcquack.net/433/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1995.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Thriller
-http://stream.mcquack.net/434/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1997.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Kids
-http://stream.mcquack.net/425/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+http://cdntv.online/hls/k9nmfxjv5wyr/1991.m3u8
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Soviet
+http://cdntv.online/hls/k9nmfxjv5wyr/1983.m3u8
+
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",BCU СССР HD
 http://stream.mcquack.net/488/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 
