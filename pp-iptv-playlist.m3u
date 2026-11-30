@@ -466,7 +466,7 @@ http://88.212.15.30/live/test_doma_hd_hevc/playlist.m3u8
 http://88.212.15.30/live/test_joj_25p/playlist.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",JOJ 24
-http://193.33.39.108:8088/joj24/index.m3u8
+https://santovic-test.6f.sk/sktv-forwarders/get.php?x=JOJ24
 
 #EXTINF:-1 group-title="2 - Slovenské",JOJ Cinema
 http://88.212.15.30/live/test_joj_cinema_25p/playlist.m3u8
@@ -545,23 +545,6 @@ http://88.212.15.30/live/tanecnesutaze/index.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",NR SR
 https://dash4.antik.sk/live/test_nrsr/playlist.m3u8
-
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 1 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 group-title="2 - Slovenské",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
 
 
 
@@ -737,12 +720,6 @@ http://88.212.15.30/live/test_ocko_expres/playlist.m3u8
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 #EXTINF:-1 group-title="3 - České",Óčko Star
 http://88.212.15.30/live/test_ocko_star/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Oneplay Sport 1
-http://45.129.141.180:9981/stream/channel/65ad908ad1eaca54984564e90aa54a14
-#EXTINF:-1 group-title="3 - České",Oneplay Sport 2
-http://45.129.141.180:9981/stream/channel/67d14f66fce0256c46b842802204a5e3
-#EXTINF:-1 group-title="3 - České",Oneplay Sport 3
-http://45.129.141.180:9981/stream/channel/fb1c3cdfdd05ed24d8a459fe46a62a10
 #EXTINF:-1 group-title="3 - České",Premier Sport 1
 http://45.129.141.180:9981/stream/channel/584e6d781e08d1eb35bf2ad1bd4b220c
 #EXTINF:-1 group-title="3 - České",Premier Sport 2
@@ -1348,22 +1325,22 @@ https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 # FRANCÚZSKE
 
 #EXTINF:-1 group-title="Francúzske",TF1
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",TF1 Séries Films
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",France 2
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",France 3
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",France 5
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",France 4 (detský)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",Gulli (detský)
 http://99.27.51.147:8080/Gulli/index.m3u8
@@ -1387,7 +1364,7 @@ https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
 https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 
 #EXTINF:-1 group-title="Francúzske",LCI
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8?bitrate=8192000&audioId=1&videoId=0
 
 #EXTINF:-1 group-title="Francúzske",RMC Découverte
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
@@ -1473,10 +1450,10 @@ https://dash4.antik.sk/live/test_ewtn_tizen/playlist.m3u8
 # RAKÚSKE
 
 #EXTINF:-1 group-title="Rakúske",ORF 1
-https://test06.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
+https://test13.mdn.ors.at/orf/orf1/qxa/manifest.m3u8
 
 #EXTINF:-1 group-title="Rakúske",ORF 2
-https://test02.mdn.ors.at/orf/orf2/qxa/manifest.m3u8
+https://test06.mdn.ors.at/orf/orf2/qxb/manifest.m3u8
 
 #EXTINF:-1 group-title="Rakúske",ORF 2 (Alt.2)
 http://88.212.15.30/live/test_orf_zwei_tizen/playlist.m3u8
@@ -2103,6 +2080,33 @@ https://simf.1tvcrimea.ru/simferopol24.m3u8
 
 # Ruské kanály - tematické - FILMY A SERIÁLY
 
+#EXTINF:-1 tvg-id="vip-premiere" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Премьера
+http://stream.mcquack.net/202/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+
+#EXTINF:-1 tvg-id="vip-megahit" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Мегахит
+http://stream.mcquack.net/200/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000
+http://stream.mcquack.net/110/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+
+#EXTINF:-1 tvg-id="domkino-premium" group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино Премиум
+http://stream.mcquack.net/108/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино
+http://stream.mcquack.net/236/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Мосфильм Золотая коллекция
+http://stream.mcquack.net/369/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
+
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Наше Новое Кино
+http://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
+
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское
+http://cdntv.online/hls/k9nmfxjv5wyr/411.m3u8
+
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское (Alt.)
+http://46.53.200.153:7777/play/a01g/index.m3u8
+
 #EXTINF:-1 tvg-id="amedia-hit" group-title="Ruské tematické FILMY A SERIÁLY",Amedia Hit
 http://stream.mcquack.net/162/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 
@@ -2115,15 +2119,6 @@ http://cdntv.online/hls/k9nmfxjv5wyr/402.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2 (Alt.)
 https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="vip-premiere" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Премьера
-http://stream.mcquack.net/202/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 tvg-id="vip-megahit" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Мегахит
-http://stream.mcquack.net/200/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000
-http://stream.mcquack.net/110/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
 #EXTINF:-1 tvg-id="tv1000-action" group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 action
 http://stream.mcquack.net/100/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 
@@ -2132,21 +2127,6 @@ http://stream.mcquack.net/201/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 
 #EXTINF:-1 tvg-id="vip-serial" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Сериал
 http://stream.mcquack.net/311/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 tvg-id="domkino-premium" group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино Премиум
-http://stream.mcquack.net/108/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино
-http://stream.mcquack.net/236/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Мосфильм Золотая коллекция
-http://stream.mcquack.net/369/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское
-http://cdntv.online/hls/k9nmfxjv5wyr/411.m3u8
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское (Alt.)
-http://46.53.200.153:7777/play/a01g/index.m3u8
 
 #EXTINF:-1 tvg-id="ntv-serial" group-title="Ruské tematické FILMY A SERIÁLY",НТВ Сериал
 https://cdn.ntv.ru/th_serial/playlist.m3u8
@@ -2174,9 +2154,6 @@ http://stream.mcquack.net/133/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Кинопоказ
 http://stream.mcquack.net/64/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Наше Новое Кино
-http://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Родное кино
 http://stream.mcquack.net/242/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
@@ -2254,9 +2231,6 @@ http://cdntv.online/hls/k9nmfxjv5wyr/1997.m3u8
 http://cdntv.online/hls/k9nmfxjv5wyr/1991.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Soviet
 http://cdntv.online/hls/k9nmfxjv5wyr/1983.m3u8
-
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",BCU СССР HD
-http://stream.mcquack.net/488/tracks-v1a1/mono.ts.m3u8?ads=0&filter.tracks=v1a1
 
 
 
