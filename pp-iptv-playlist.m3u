@@ -1064,6 +1064,9 @@ http://185.152.180.23:80/HGTV_HD/index.m3u8
 http://141.94.193.53:80/HGTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Hír TV
+http://185.152.180.23:80/Hir_TV_HD/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Hír TV (Alt.)
 http://141.94.193.53:80/HirTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",History
@@ -1669,10 +1672,6 @@ https://dash4.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 
 #EXTINF:-1 group-title="Indonézske",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-#EXTINF:-1 group-title="Indonézske",Al Wafa Tarim
-https://ammedia.siar.us/ammedia/live/playlist.m3u8
-#EXTINF:-1 group-title="Indonézske",Balikpapan TV
-http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 group-title="Indonézske",BRTV
 https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 #EXTINF:-1 group-title="Indonézske",CNN Indonesia
@@ -1685,16 +1684,12 @@ https://hgmtv.com:19360/garudatvlivestreaming/1080p.m3u8
 https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 group-title="Indonézske",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
-#EXTINF:-1 group-title="Indonézske",JTV Surabaya
-http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 group-title="Indonézske",JTV Kediri HD
 http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 group-title="Indonézske",Kawanua TV
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 group-title="Indonézske",Lingkar TV
 https://lingkartv.my.id/hls/lingkartv.m3u8
-#EXTINF:-1 group-title="Indonézske",Metro TV
-https://edge.medcom.id/live-edge/smil:metro.smil/chunklist_w486454319_b1492000_sleng.m3u8
 #EXTINF:-1 group-title="Indonézske",Nabawi TV
 http://202.150.161.117:8000/play/NabawiTV
 #EXTINF:-1 group-title="Indonézske",Nusantara TV
@@ -2121,7 +2116,7 @@ http://cdntv.online/hls/k9nmfxjv5wyr/106.m3u8
 http://cdntv.online/hls/k9nmfxjv5wyr/105.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000
-http://cdntv.online/hls/k9nmfxjv5wyr/103.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/410.m3u8
 
 #EXTINF:-1 tvg-id="domkino-premium" group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино Премиум
 http://cdntv.online/hls/k9nmfxjv5wyr/112.m3u8
@@ -2138,16 +2133,13 @@ http://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское
 http://cdntv.online/hls/k9nmfxjv5wyr/411.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское (Alt.)
-http://cdntv.online/hls/k9nmfxjv5wyr/102.m3u8
-
 #EXTINF:-1 tvg-id="amedia-hit" group-title="Ruské tematické FILMY A SERIÁLY",Amedia Hit
 http://cdntv.online/hls/k9nmfxjv5wyr/499.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А1 ❌
-http://cdntv.online/hls/k9nmfxjv5wyr/401.m3u8
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А1
+http://cdntv.online/hls/k9nmfxjv5wyr/109.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2 ❌
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2
 http://cdntv.online/hls/k9nmfxjv5wyr/498.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2 (Alt.)
@@ -2168,7 +2160,7 @@ https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" group-title="Ruské tematické FILMY A SERIÁLY",НТВ Хит
 https://cdn.ntv.ru/th_hit/playlist.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Русский Детектив ❌
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Русский Детектив
 http://cdntv.online/hls/k9nmfxjv5wyr/137.m3u8
 
 #EXTINF:-1 tvg-id="premialnoe" group-title="Ruské tematické FILMY A SERIÁLY",Премиальное
@@ -2177,14 +2169,14 @@ http://cdntv.online/hls/k9nmfxjv5wyr/901.m3u8
 #EXTINF:-1 tvg-id="blokbaster" group-title="Ruské tematické FILMY A SERIÁLY",Блокбастер
 http://cdntv.online/hls/k9nmfxjv5wyr/1031.m3u8
 
-#EXTINF:-1 tvg-id="khit" group-title="Ruské tematické FILMY A SERIÁLY",Хит ❌
-http://cdntv.online/hls/k9nmfxjv5wyr/1025.m3u8
+#EXTINF:-1 tvg-id="khit" group-title="Ruské tematické FILMY A SERIÁLY",Кинохит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Киносемья
 http://cdntv.online/hls/k9nmfxjv5wyr/414.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Киномикс ❌
-http://cdntv.online/hls/k9nmfxjv5wyr/120.m3u8
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Кинопоказ
 http://cdntv.online/hls/k9nmfxjv5wyr/904.m3u8
@@ -2193,7 +2185,7 @@ http://cdntv.online/hls/k9nmfxjv5wyr/904.m3u8
 http://cdntv.online/hls/k9nmfxjv5wyr/514.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Любимое Кино ❌
-http://46.32.176.50/lubimoekino/index.m3u8
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Остросюжетное
 http://cdntv.online/hls/k9nmfxjv5wyr/902.m3u8
@@ -2210,7 +2202,7 @@ http://cdntv.online/hls/k9nmfxjv5wyr/113.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",НСТ
 http://cdntv.online/hls/k9nmfxjv5wyr/131.m3u8
 
-#EXTINF:-1 tvg-id="shokiruyushchee" group-title="Ruské tematické FILMY A SERIÁLY",Шокирующее ❌
+#EXTINF:-1 tvg-id="shokiruyushchee" group-title="Ruské tematické FILMY A SERIÁLY",Шокирующее
 http://cdntv.online/hls/k9nmfxjv5wyr/905.m3u8
 
 #EXTINF:-1 tvg-id="dorama" group-title="Ruské tematické FILMY A SERIÁLY",Дорама
@@ -2294,13 +2286,10 @@ http://cdntv.online/hls/k9nmfxjv5wyr/484.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-detskoe" group-title="Ruské tematické RÔZNE",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",Ностальгия
-http://176.118.197.101/Nostalgiya/index.m3u8
-
-#EXTINF:-1 tvg-id="doktor" group-title="Ruské tematické RÔZNE",Доктор ❌
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",Ностальгия ❌
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 tvg-id="doktor" group-title="Ruské tematické RÔZNE",Доктор (Alt.)
+#EXTINF:-1 tvg-id="doktor" group-title="Ruské tematické RÔZNE",Доктор
 http://178.134.1.158:8081/doktor/index.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Кухня ТВ
@@ -2324,8 +2313,8 @@ http://cdntv.online/hls/k9nmfxjv5wyr/324.m3u8
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Живая природа
 http://cdntv.online/hls/k9nmfxjv5wyr/449.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",Зоопарк
-http://178.134.1.158:8081/zoopark/index.m3u8
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",Зоопарк ❌
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",viju+ Планета
 http://cdntv.online/hls/k9nmfxjv5wyr/375.m3u8
@@ -2336,7 +2325,7 @@ http://cdntv.online/hls/k9nmfxjv5wyr/378.m3u8
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Моя стихия ❌
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 tvg-id="oxotnik-i-rybolov" group-title="Ruské tematické RÔZNE",Охотник и рыболов ❌
+#EXTINF:-1 tvg-id="oxotnik-i-rybolov" group-title="Ruské tematické RÔZNE",Охотник и рыболов
 http://cdntv.online/hls/k9nmfxjv5wyr/274.m3u8
 
 #EXTINF:-1 tvg-id="dikaya-oxota-hd" group-title="Ruské tematické RÔZNE",Дикая охота ❌
@@ -2351,8 +2340,8 @@ http://cdntv.online/hls/k9nmfxjv5wyr/373.m3u8
 #EXTINF:-1 tvg-id="viasat-history" group-title="Ruské tematické RÔZNE",viju History
 http://cdntv.online/hls/k9nmfxjv5wyr/374.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",Наука ❌
-http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",Наука
+https://vod.tuva.ru/nauka2/index.m3u8
 
 #EXTINF:-1 tvg-id="smotrim-100-fakty" group-title="Ruské tematické RÔZNE",Смотрим 100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
