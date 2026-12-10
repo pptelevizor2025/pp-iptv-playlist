@@ -772,6 +772,8 @@ http://88.212.15.30/live/test_home_hevc/playlist.m3u8
 http://88.212.15.30/live/test_sport1_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Sport 2
 http://88.212.15.30/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 group-title="3 - České",Story4 Czechia
+http://88.212.7.14/live/story_4_cze_atk/index.m3u8
 #EXTINF:-1 group-title="3 - České",TLC
 http://88.212.15.30/live/test_tlc_1200_atk/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Travel Channel
@@ -956,7 +958,7 @@ http://141.94.193.53:80/AMC_HD/index.m3u8
 http://88.212.7.14/live/animal_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Arena 4
-http://141.94.193.53:80/Arena4_HD/index.m3u8
+http://88.212.7.14/live/arena4/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",ATV
 http://88.212.15.30/live/test_atv_hungary_1200_atk/playlist.m3u8
@@ -969,6 +971,9 @@ http://88.212.15.30/live/axn_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",AXN Black
 http://141.94.193.53:80/axn_black/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",AXN Crime
+http://88.212.7.14/live/viasat_film/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",BBC Earth HU
 http://185.152.180.23:80/BBC_Earth_HD/index.m3u8
@@ -986,10 +991,10 @@ http://141.94.193.53:80/Cinemax_2_HD/index.m3u8
 http://141.94.193.53:80/Cool_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Discovery Channel
-http://185.152.180.23:80/Discovery_Channel_HD/index.m3u8
+http://88.212.7.14/live/discovery_hungary/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Discovery Channel (Alt.)
-http://141.94.193.53:80/Discovery_Channel_HD/index.m3u8
+http://185.152.180.23:80/Discovery_Channel_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Dikh TV
 http://88.212.15.30/live/dikh/index.m3u8
@@ -1013,10 +1018,10 @@ http://185.152.180.23:80/Euronews_HD/index.m3u8
 http://141.94.193.53:80/EuroNews_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Eurosport 1
-http://141.94.193.53:80/Eurosport_1_HD/index.m3u8
+http://88.212.7.14/live/esp1_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Eurosport 2
-http://141.94.193.53:80/Eurosport_2_HD/index.m3u8
+http://88.212.7.14/live/esp2_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Film+
 http://88.212.15.30/live/film_plus_hun_atk/index.m3u8
@@ -1058,10 +1063,10 @@ http://141.94.193.53:80/HBO2_HD/index.m3u8
 http://141.94.193.53:80/HBO3_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",HGTV
-http://185.152.180.23:80/HGTV_HD/index.m3u8
+http://88.212.7.14/live/hgtv_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",HGTV (Alt.)
-http://141.94.193.53:80/HGTV_HD/index.m3u8
+http://185.152.180.23:80/HGTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Hír TV
 http://185.152.180.23:80/Hir_TV_HD/index.m3u8
@@ -1071,6 +1076,9 @@ http://141.94.193.53:80/HirTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",History
 http://88.212.15.30/live/history_hun/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Investigation Discovery
+http://88.212.7.14/live/id_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Izaura TV
 http://88.212.15.30/live/izaura/index.m3u8
@@ -1131,6 +1139,9 @@ http://88.212.15.30/live/ngw_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Nick Jr.
 http://88.212.15.30/live/nick_junior_hun/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Nickelodeon
+http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Nicktoons
 http://88.212.15.30/live/nicktoons_hungary/index.m3u8
@@ -1196,7 +1207,7 @@ http://88.212.15.30/live/test_fishing_hunting/playlist.m3u8
 http://88.212.15.30/live/tlc_hungary/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Travel Channel
-http://141.94.193.53:80/Travel_Channel_HD/index.m3u8
+http://88.212.7.14/live/travel_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",TV2
 http://88.212.15.30/live/test_tv_2_hungary_1200_atk/playlist.m3u8
@@ -1588,6 +1599,9 @@ http://88.212.15.50/live/real_madrid_tv/index.m3u8
 
 #EXTINF:-1 group-title="Angličtina",SuperYacht TV
 https://dash4.antik.sk/live/test_superyacht/playlist.m3u8
+
+#EXTINF:-1 group-title="Angličtina",W-Sport
+http://88.212.7.14/live/wsport_atk/index.m3u8
 
 #EXTINF:-1 group-title="Angličtina",English Club TV
 https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
@@ -2184,8 +2198,8 @@ http://cdntv.online/hls/k9nmfxjv5wyr/904.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Родное кино
 http://cdntv.online/hls/k9nmfxjv5wyr/514.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Любимое Кино ❌
-http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Любимое Кино
+http://cdntv.online/hls/k9nmfxjv5wyr/1149.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Остросюжетное
 http://cdntv.online/hls/k9nmfxjv5wyr/902.m3u8
@@ -2286,8 +2300,8 @@ http://cdntv.online/hls/k9nmfxjv5wyr/484.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-detskoe" group-title="Ruské tematické RÔZNE",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",Ностальгия ❌
-http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",Ностальгия
+http://cdntv.online/hls/k9nmfxjv5wyr/172.m3u8
 
 #EXTINF:-1 tvg-id="doktor" group-title="Ruské tematické RÔZNE",Доктор
 http://178.134.1.158:8081/doktor/index.m3u8
@@ -2358,9 +2372,6 @@ http://cdntv.online/hls/k9nmfxjv5wyr/379.m3u8
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",viju+ sport
 http://cdntv.online/hls/k9nmfxjv5wyr/460.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",FON Music
-https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/index.m3u8
-
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",МУЗ-ТВ
 http://cdntv.online/hls/k9nmfxjv5wyr/2280.m3u8
 
@@ -2372,6 +2383,9 @@ http://cdntv.online/hls/k9nmfxjv5wyr/75.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",РУ.ТВ (Alt.2)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=TQIM0or5sEptozooQcCfbQ&e=2090614602&scheme=https
+
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",FON Music
+https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Russian MusicBox
 http://cdntv.online/hls/k9nmfxjv5wyr/76.m3u8
