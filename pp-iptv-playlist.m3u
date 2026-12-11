@@ -976,10 +976,10 @@ http://141.94.193.53:80/axn_black/index.m3u8
 http://88.212.7.14/live/viasat_film/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",BBC Earth HU
-http://185.152.180.23:80/BBC_Earth_HD/index.m3u8
+http://88.212.7.14/live/bbce_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",BBC Earth HU (Alt.)
-http://141.94.193.53:80/BBC_Earth_HD/index.m3u8
+http://185.152.180.23:80/BBC_Earth_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Cinemax
 http://141.94.193.53:80/Cinemax_HD/index.m3u8
@@ -1023,6 +1023,12 @@ http://88.212.7.14/live/esp1_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Eurosport 2
 http://88.212.7.14/live/esp2_hun/index.m3u8
 
+#EXTINF:-1 group-title="Maďarské",EWTN/Bonum TV | Katolikus Televízió
+https://dash4.antik.sk/live/ewtn_bonum/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Fem3
+http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
+
 #EXTINF:-1 group-title="Maďarské",Film+
 http://88.212.15.30/live/film_plus_hun_atk/index.m3u8
 
@@ -1038,6 +1044,9 @@ http://185.152.180.23:80/Film_Mania_HD/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Film Mania (Alt.)
 http://141.94.193.53:80/Film_Mania_HD/index.m3u8
 
+#EXTINF:-1 group-title="Maďarské",FilmBox+ comedy
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+
 #EXTINF:-1 group-title="Maďarské",FilmBox+ emotion
 http://185.152.180.23:80/FilmBox_Extra_HD/index.m3u8
 
@@ -1046,6 +1055,9 @@ http://88.212.15.30/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",FilmBox+ one
 http://88.212.15.30/live/filmbox_hungary/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Fishing and Hunting
+http://88.212.7.14/live/fishing_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Food Network
 http://88.212.15.30/live/fn_hungary/index.m3u8
@@ -1109,6 +1121,9 @@ http://88.212.15.30/live/test_m_5_hun_atk_1200/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Magyar Mozi TV
 http://88.212.15.30/live/mozi/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Match4
+http://141.94.193.53:80/Match4_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",MAX 4
 http://141.94.193.53:80/MAX4_HD/index.m3u8
@@ -1199,9 +1214,6 @@ http://88.212.15.30/live/test_story_4_atk_1200/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Super TV2
 http://88.212.15.30/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
-
-#EXTINF:-1 group-title="Maďarské",The Fishing & Hunting Channel
-http://88.212.15.30/live/test_fishing_hunting/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",TLC
 http://88.212.15.30/live/tlc_hungary/index.m3u8
