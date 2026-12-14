@@ -1271,15 +1271,15 @@ http://88.212.15.30/live/zenebutik/index.m3u8
 # Španielske kanály
 
 #EXTINF:-1 group-title="Španielske",La 1
-https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-
-#EXTINF:-1 group-title="Španielske",La 1 (Alt.)
-http://90.170.214.40:9700/stream/newtivify/la1/master.m3u8
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_720.m3u8
 
 #EXTINF:-1 group-title="Španielske",La 2
-https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_720.m3u8
 
-#EXTINF:-1 group-title="Španielske",RTVE 24h
+#EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_720.m3u8
+
+#EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas (Alt.)
 http://90.183.52.46:4000/play/a04i/index.m3u8
 
 #EXTINF:-1 group-title="Španielske",TVE Internacional Europe
@@ -1290,9 +1290,6 @@ http://90.183.52.46:4000/play/a04h/index.m3u8
 
 #EXTINF:-1 group-title="Španielske",TVE Star
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-
-#EXTINF:-1 group-title="Španielske",Antena 3
-http://90.170.214.40:9700/stream/newtivify/antena3hd/master.m3u8
 
 #EXTINF:-1 group-title="Španielske",CGTN Spanish | China
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
@@ -1375,7 +1372,7 @@ http://102.129.186.182:81/tv8/index.m3u8
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 
 #EXTINF:-1 group-title="Talianske",Radio Norba TV
-https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
+https://stream12.xdevel.com/video0s975885-2349/stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Talianske",Cusano Italia TV
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
