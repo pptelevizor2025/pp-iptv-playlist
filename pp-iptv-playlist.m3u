@@ -1935,25 +1935,25 @@ http://cdntv.online/hls/k9nmfxjv5wyr/871.m3u8
 https://edge51.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="belarus1" group-title="Bieloruské",Беларусь 1
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_b5160000_sleng.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/997.m3u8
 
 #EXTINF:-1 tvg-id="belarus2" group-title="Bieloruské",Беларусь 2
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/771.m3u8
 
 #EXTINF:-1 tvg-id="belarus3" group-title="Bieloruské",Беларусь 3
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/1000.m3u8
 
 #EXTINF:-1 tvg-id="belarus3" group-title="Bieloruské",Беларусь 4 Витебск
 https://edge51.dc.beltelecom.by/vtv/_definst_/bt4.stream/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="belarus5" group-title="Bieloruské",Беларусь 5 (Sport)
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_b2660000_sleng.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/1001.m3u8
 
 #EXTINF:-1 tvg-id="belarus24" group-title="Bieloruské",Беларусь 24
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_b5160000_sleng.m3u8
+http://ott-7.sevstar.net/belarus24/index.m3u8
 
 #EXTINF:-1 tvg-id="pervy-info-by" group-title="Bieloruské",Первый информационный
-https://edge51.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_b5160000_sleng.m3u8
+http://cdntv.online/hls/k9nmfxjv5wyr/1946.m3u8
 
 
 
