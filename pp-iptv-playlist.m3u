@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://www.open-epg.com/files/slovakia.xml.gz"
 
 # Akvárium
 
@@ -383,7 +383,7 @@ https://dash4.antik.sk/live/test_cgtn_doc/playlist.m3u8
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN English
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN English (Alt.)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN English (alt.)
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CGTN Russian
@@ -414,126 +414,126 @@ https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 
 # 2 - Slovenské kanály
 
-#EXTINF:-1 group-title="2 - Slovenské",Jojko
+#EXTINF:-1 tvg-id="Jojko.sk" group-title="2 - Slovenské",Jojko
 http://88.212.15.30/live/test_jojko_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Rik TV
+#EXTINF:-1 tvg-id="RiKTV.sk" group-title="2 - Slovenské",Rik TV
 https://dash4.antik.sk/live/rik_atk/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",RiK TV (Alt.) 
+#EXTINF:-1 tvg-id="RiKTV.sk" group-title="2 - Slovenské",RiK TV (alt.) 
 http://88.212.15.30/live/test_rik/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Turbo TV
+#EXTINF:-1 tvg-id="TurboTV.sk" group-title="2 - Slovenské",Turbo TV
 https://dash4.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",Haha TV
 https://dash4.antik.sk/live/test_haha_tv/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Jednotka STV 1
+#EXTINF:-1 tvg-id="Jednotka.sk" group-title="2 - Slovenské",Jednotka STV 1
 http://88.212.15.30/live/test_jednotka_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Dvojka STV 2
+#EXTINF:-1 tvg-id="Dvojka.sk" group-title="2 - Slovenské",Dvojka STV 2
 http://88.212.15.30/live/test_dvojka_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",RTVS Šport
+#EXTINF:-1 tvg-id="RTVSSport.sk" group-title="2 - Slovenské",RTVS Šport
 http://88.212.15.30/live/test_rtvs_sport_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",RTVS:24
+#EXTINF:-1 tvg-id="RTVS24.sk" group-title="2 - Slovenské",RTVS:24
 http://88.212.15.30/live/test_trojka_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",TA3
+#EXTINF:-1 tvg-id="TA3.sk" group-title="2 - Slovenské",TA3
 http://88.212.15.30/live/test_ta3_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Markiza
+#EXTINF:-1 tvg-id="Markiza.sk" group-title="2 - Slovenské",Markiza
 http://88.212.15.30/live/test_markiza_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Markiza Krimi
+#EXTINF:-1 tvg-id="MarkizaKrimi.sk" group-title="2 - Slovenské",Markiza Krimi
 http://88.212.15.30/live/test_markiza_krimi_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Markiza Krimi (Alt.)
+#EXTINF:-1 tvg-id="MarkizaKrimi.sk" group-title="2 - Slovenské",Markiza Krimi (alt.)
 https://cdnsk003.panaccess.com/local/Markiza_krimi/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Markiza Klasik
+#EXTINF:-1 tvg-id="MarkizaKlasik.sk" group-title="2 - Slovenské",Markiza Klasik
 https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Dajto
+#EXTINF:-1 tvg-id="Dajto.sk" group-title="2 - Slovenské",Dajto
 http://88.212.15.30/live/test_dajto_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Doma
+#EXTINF:-1 tvg-id="Doma.sk" group-title="2 - Slovenské",Doma
 http://88.212.15.30/live/test_doma_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ
+#EXTINF:-1 tvg-id="JOJ.sk" group-title="2 - Slovenské",JOJ
 http://88.212.15.30/live/test_joj_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ 24 ❌
+#EXTINF:-1 tvg-id="JOJ24.sk" group-title="2 - Slovenské",JOJ 24 ❌
 #EXTVLCOPT:http-referrer=https://media.joj.sk/
 #EXTVLCOPT:adaptive-use-access
 https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Cinema
+#EXTINF:-1 tvg-id="JOJCinema.sk" group-title="2 - Slovenské",JOJ Cinema
 http://88.212.15.30/live/test_joj_cinema_25p/playlist.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",JOJ Family
 http://88.212.15.30/live/test_joj_family_hevc_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Krimi
+#EXTINF:-1 tvg-id="JOJKRIMI.sk" group-title="2 - Slovenské",JOJ Krimi
 http://88.212.15.30/live/test_wau_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Plus
+#EXTINF:-1 tvg-id="JOJPlus.sk" group-title="2 - Slovenské",JOJ Plus
 http://88.212.15.30/live/test_pluska_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Svet
+#EXTINF:-1 tvg-id="JOJSvet.sk" group-title="2 - Slovenské",JOJ Svet
 http://88.212.15.30/live/test_joj_svet/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Šport
+#EXTINF:-1 tvg-id="JOJSport.sk" group-title="2 - Slovenské",JOJ Šport
 http://88.212.15.30/live/test_joj_sport_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Šport 2
+#EXTINF:-1 tvg-id="JOJSport2.sk" group-title="2 - Slovenské",JOJ Šport 2
 http://88.212.15.30/live/joj_sport_2_avc/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",TV Lux
+#EXTINF:-1 tvg-id="TVLUX.sk" group-title="2 - Slovenské",TV Lux
 https://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",TV Lux (Alt.)
+#EXTINF:-1 tvg-id="TVLUX.sk" group-title="2 - Slovenské",TV Lux (alt.)
 http://88.212.15.50/live/test_lux_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Kanal 1
+#EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1
 https://dash4.antik.sk/live/test_upnetwork/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Kanal 1 (Alt.)
+#EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1 (alt.)
 http://88.212.15.30/live/test_upnetwork/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Kanal 1 Sport
+#EXTINF:-1 tvg-id="Kanal1Sport.sk" group-title="2 - Slovenské",Kanal 1 Sport
 http://88.212.15.30/live/test_arenasport/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Kanal 1 Xtra
+#EXTINF:-1 tvg-id="Kanal1Xtra.sk" group-title="2 - Slovenské",Kanal 1 Xtra
 http://88.212.15.30/live/test_arenasport_dva/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Park TV
+#EXTINF:-1 tvg-id="ParkTV.sk" group-title="2 - Slovenské",Park TV
 https://dash4.antik.sk/live/test_park_tv/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Skvelé TV
+#EXTINF:-1 tvg-id="SkveleTV.sk" group-title="2 - Slovenské",Skvelé TV
 https://dash4.antik.sk/live/test_skvele_tv_fhd/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",TV Paprika (SK/CZ)
+#EXTINF:-1 tvg-id="TVPaprika.sk" group-title="2 - Slovenské",TV Paprika (SK/CZ)
 http://88.212.15.30/live/test_parpika_tv_sd_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",TV Doktor
+#EXTINF:-1 tvg-id="TVDoktor.sk" group-title="2 - Slovenské",TV Doktor
 https://dash4.antik.sk/live/tv_doktor/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",TV Doktor (Alt.)
+#EXTINF:-1 tvg-id="TVDoktor.sk" group-title="2 - Slovenské",TV Doktor (alt.)
 https://live.tvdoktor.sk/high/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Folklorika Tv
+#EXTINF:-1 tvg-id="FolklorikaTV.sk" group-title="2 - Slovenské",Folklorika Tv
 http://88.212.15.30/live/test_folklorika_atktv/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Senzi
+#EXTINF:-1 tvg-id="Senzi.sk" group-title="2 - Slovenské",Senzi
 http://88.212.15.30/live/test_senzi_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Šláger Originál
+#EXTINF:-1 tvg-id="SlagerOriginal.sk" group-title="2 - Slovenské",Šláger Originál
 https://stream-13.mazana.tv/slagroriginal.m3u8s
 
-#EXTINF:-1 group-title="2 - Slovenské",Šláger Muzika
+#EXTINF:-1 tvg-id="SlagerMuzika.sk" group-title="2 - Slovenské",Šláger Muzika
 https://dash4.antik.sk/live/test_slagr_2_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",Šláger Premium
@@ -542,7 +542,7 @@ https://dash4.antik.sk/live/test_slager_premium_hd/playlist.m3u8
 #EXTINF:-1 group-title="2 - Slovenské",Tanečné súťaže
 https://dash4.antik.sk/live/tanecnesutaze/index.m3u8
 
-#EXTINF:-1 group-title="2 - Slovenské",Tanečné súťaže (Alt.)
+#EXTINF:-1 group-title="2 - Slovenské",Tanečné súťaže (alt.)
 http://88.212.15.30/live/tanecnesutaze/index.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",NR SR
@@ -552,143 +552,143 @@ https://dash4.antik.sk/live/test_nrsr/playlist.m3u8
 
 # 3 - České kanály
 
-#EXTINF:-1 group-title="3 - České",A11
+#EXTINF:-1 tvg-id="A11.sk" group-title="3 - České",A11
 https://dash4.antik.sk/live/test_regionalni_tv/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",AMC
+#EXTINF:-1 tvg-id="AMC.sk" group-title="3 - České",AMC
 http://88.212.15.30/live/test_amc_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",AMS
 http://88.212.15.50/live/test_ams/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Animal Planet
+#EXTINF:-1 tvg-id="AnimalPlanet.sk" group-title="3 - České",Animal Planet
 http://88.212.15.30/live/test_animal_planet_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",AXN
+#EXTINF:-1 tvg-id="AXN.sk" group-title="3 - České",AXN
 http://88.212.15.30/live/test_axn/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",AXN Black
+#EXTINF:-1 tvg-id="AXNBlack.sk" group-title="3 - České",AXN Black
 http://88.212.15.30/live/test_black/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",AXN White
+#EXTINF:-1 tvg-id="AXNWhite.sk" group-title="3 - České",AXN White
 http://88.212.15.30/live/test_white/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Ballcasterz
 http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8
-#EXTINF:-1 group-title="3 - České",Barrandov Krimi
+#EXTINF:-1 tvg-id="BarrandovKrimi.sk" group-title="3 - České",Barrandov Krimi
 https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Barrandov Krimi (Alt.)
+#EXTINF:-1 tvg-id="BarrandovKrimi.sk" group-title="3 - České",Barrandov Krimi (alt.)
 http://88.212.15.30/live/test_barrandov_plus_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Barrandov Kino
+#EXTINF:-1 tvg-id="KinoBarrandov.sk" group-title="3 - České",Barrandov Kino
 http://88.212.15.30/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Barrandov TV
+#EXTINF:-1 tvg-id="BarrandovTV.sk" group-title="3 - České",Barrandov TV
 http://88.212.15.30/live/test_barrandov/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",BBC Earth CZ
+#EXTINF:-1 tvg-id="BBCEarth.sk" group-title="3 - České",BBC Earth CZ
 http://88.212.15.30/live/test_bbc_eartch_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Canal+ Action
+#EXTINF:-1 tvg-id="CANALPlusAction.sk" group-title="3 - České",Canal+ Action
 http://185.188.188.237:5000/live/canalaction/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Cartoon Network
+#EXTINF:-1 tvg-id="CartoonNetwork.sk" group-title="3 - České",Cartoon Network
 https://dash4.antik.sk/live/test_cartoon_network_tizen/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Cartoonito
+#EXTINF:-1 tvg-id="Cartoonito.sk" group-title="3 - České",Cartoonito
 https://dash4.antik.sk/live/test_boomerang_tizen/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Cinemax
+#EXTINF:-1 tvg-id="Cinemax.sk" group-title="3 - České",Cinemax
 http://88.212.15.30/live/test_cinemax_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Cinemax 2
+#EXTINF:-1 tvg-id="Cinemax2.sk" group-title="3 - České",Cinemax 2
 http://88.212.15.30/live/test_cinemax2_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",CNN Prima News
+#EXTINF:-1 tvg-id="CNNPrimaNews.sk" group-title="3 - České",CNN Prima News
 http://88.212.15.30/live/test_cnn_pirma_news/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Crime and Investigation
+#EXTINF:-1 tvg-id="CrimeAndInvestigation.sk" group-title="3 - České",Crime and Investigation
 http://88.212.15.30/live/test_cai_hevc/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",CS Film
 http://88.212.15.93/live/test_cs_film_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",CS History
+#EXTINF:-1 tvg-id="CSHistory.sk" group-title="3 - České",CS History
 http://88.212.15.30/live/test_cs_history_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",CS Mystery
+#EXTINF:-1 tvg-id="CSMystery.sk" group-title="3 - České",CS Mystery
 http://88.212.15.30/live/test_cs_mystery_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ČT 1
+#EXTINF:-1 tvg-id="CT1.sk" group-title="3 - České",ČT 1
 http://88.212.15.30/live/test_ct1_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ČT 2
+#EXTINF:-1 tvg-id="CT2.sk" group-title="3 - České",ČT 2
 http://88.212.15.30/live/test_ct2_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ČT 24
+#EXTINF:-1 tvg-id="CT24.sk" group-title="3 - České",ČT 24
 https://dash4.antik.sk/live/ct24_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ČT 24 (Alt.)
+#EXTINF:-1 tvg-id="CT24.sk" group-title="3 - České",ČT 24 (alt.)
 http://88.212.15.30/live/test_ct24_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ČT:D / ČT art
+#EXTINF:-1 tvg-id="CTDCTArt.sk" group-title="3 - České",ČT:D / ČT art
 http://88.212.15.30/live/ct_art_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",ČT Sport
 http://88.212.15.30/live/ct_sport_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ČT Sport (Alt.)
+#EXTINF:-1 group-title="3 - České",ČT Sport (alt.)
 http://88.212.15.30/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Discovery
+#EXTINF:-1 tvg-id="DiscoveryChannel.sk" group-title="3 - České",Discovery
 http://88.212.15.30/live/test_discovery_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Disney Channel
+#EXTINF:-1 tvg-id="DisneyChannel.sk" group-title="3 - České",Disney Channel
 http://88.212.15.30/live/test_disney/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Disney Junior
+#EXTINF:-1 tvg-id="DisneyJunior.sk" group-title="3 - České",Disney Junior
 http://88.212.15.30/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Duck TV
+#EXTINF:-1 tvg-id="DuckTV.sk" group-title="3 - České",Duck TV
 https://dash4.antik.sk/live/duck_tv/index.m3u8
-#EXTINF:-1 group-title="3 - České",Duck TV (Alt.)
+#EXTINF:-1 tvg-id="DuckTV.sk" group-title="3 - České",Duck TV (alt.)
 http://88.212.15.30/live/test_duck_tv_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Duck TV plus
+#EXTINF:-1 tvg-id="DuckTVPlus.sk" group-title="3 - České",Duck TV plus
 https://dash4.antik.sk/live/test_duck_plus/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",DVTV Extra
+#EXTINF:-1 tvg-id="DVTVEXTRA.sk" group-title="3 - České",DVTV Extra
 https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
 #EXTINF:-1 group-title="3 - České",Elektrika TV
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Eurosport 1 CZ
+#EXTINF:-1 tvg-id="Eurosport1.sk" group-title="3 - České",Eurosport 1 CZ
 http://185.188.188.237:5000/live/eurosport/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Eurosport 2 CZ
+#EXTINF:-1 tvg-id="Eurosport2.sk" group-title="3 - České",Eurosport 2 CZ
 http://185.188.188.237:5000/live/eurosport2/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Eurosport 4K CZ
 http://88.212.15.30/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Film+
+#EXTINF:-1 tvg-id="FilmPlus.sk" group-title="3 - České",Film+
 http://88.212.15.30/live/test_film_plus_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Filmbox+ one
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.sk" group-title="3 - České",Filmbox+ one
 http://88.212.15.30/live/test_filmbox/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",FilmBox+ festival
+#EXTINF:-1 tvg-id="FILMBOXPlusFestival.sk" group-title="3 - České",FilmBox+ festival
 https://dash4.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",FilmBox+ emotion
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.sk" group-title="3 - České",FilmBox+ emotion
 http://88.212.15.30/live/test_film_boxextra_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",FilmBox+ comedy
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.sk" group-title="3 - České",FilmBox+ comedy
 http://88.212.15.30/live/test_filmbox_family_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",FilmBox+ hits
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.sk" group-title="3 - České",FilmBox+ hits
 http://88.212.15.30/live/test_film_boxpremium_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",FilmBox+ love&crime
+#EXTINF:-1 tvg-id="FILMBOXPlusloveAndCrime.sk" group-title="3 - České",FilmBox+ love&crime
 http://88.212.15.30/live/test_filmbox_plus_atk_1200/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Fishing and Hunting
+#EXTINF:-1 tvg-id="FishingAndHunting.sk" group-title="3 - České",Fishing and Hunting
 http://88.212.15.30/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Golf Channel
+#EXTINF:-1 tvg-id="GolfChannel.sk" group-title="3 - České",Golf Channel
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",HBO
+#EXTINF:-1 tvg-id="HBO.sk" group-title="3 - České",HBO
 http://88.212.15.30/live/test_hbo_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",HBO 2
+#EXTINF:-1 tvg-id="HBO2.sk" group-title="3 - České",HBO 2
 http://88.212.15.30/live/test_hbo2_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",HBO 3
+#EXTINF:-1 tvg-id="HBO3.sk" group-title="3 - České",HBO 3
 http://88.212.15.30/live/test_hbo3_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",History
+#EXTINF:-1 tvg-id="HistoryChannel.sk" group-title="3 - České",History
 http://88.212.15.30/live/test_history/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",History2
+#EXTINF:-1 tvg-id="History2.sk" group-title="3 - České",History2
 http://88.212.15.30/live/test_h2/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",ID
+#EXTINF:-1 tvg-id="ID.sk" group-title="3 - České",ID
 http://88.212.15.30/live/test_id_hevc_atktv/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Jim Jam.cz
+#EXTINF:-1 tvg-id="JimJam.sk" group-title="3 - České",Jim Jam.cz
 http://88.212.15.30/live/test_jim_jam/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",KVIFF TV
 http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8
-#EXTINF:-1 group-title="3 - České",Lala TV
+#EXTINF:-1 tvg-id="LaLaTV.sk" group-title="3 - České",Lala TV
 http://88.212.15.30/live/test_lala_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.sk" group-title="3 - České",Love Nature
 http://88.212.15.30/live/test_lovenature/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Minimax
+#EXTINF:-1 tvg-id="Minimax.sk" group-title="3 - České",Minimax
 http://88.212.15.30/live/test_minimax/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Mňau TV
+#EXTINF:-1 tvg-id="MnauTV.sk" group-title="3 - České",Mňau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",National Geographic
+#EXTINF:-1 tvg-id="NationalGeographic.sk" group-title="3 - České",National Geographic
 http://88.212.15.30/live/test_ngc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",National Geographic Wild
+#EXTINF:-1 tvg-id="NationalGeographicWild.sk" group-title="3 - České",National Geographic Wild
 http://88.212.15.30/live/test_ngw/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nick Jr.
+#EXTINF:-1 tvg-id="NickJr.sk" group-title="3 - České",Nick Jr.
 http://88.212.15.30/live/test_nick_jr/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nickelodeon
+#EXTINF:-1 tvg-id="Nickelodeon.sk" group-title="3 - České",Nickelodeon
 http://88.212.15.30/live/test_nickelodeon_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nicktoons
+#EXTINF:-1 tvg-id="Nicktoons.sk" group-title="3 - České",Nicktoons
 http://88.212.15.30/live/test_nicktoons/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Nova
 http://88.212.15.30/live/nova_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova International
+#EXTINF:-1 tvg-id="NovaInternational.sk" group-title="3 - České",Nova International
 http://88.212.15.50/live/test_nova_int_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Nova Action
 http://88.212.15.30/live/nova_action_avc_25p/playlist.m3u8
@@ -700,53 +700,53 @@ http://88.212.15.30/live/nova_fun_avc_25p/playlist.m3u8
 http://88.212.15.30/live/nova_gold_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Nova Lady
 http://88.212.15.30/live/test_nova_lady_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 1
+#EXTINF:-1 tvg-id="NovaSport1.sk" group-title="3 - České",Nova Sport 1
 http://185.188.188.237:5000/live/novasport1/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 2
+#EXTINF:-1 tvg-id="NovaSport2.sk" group-title="3 - České",Nova Sport 2
 http://185.188.188.237:5000/live/novasport2/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 3
+#EXTINF:-1 tvg-id="NovaSport3.sk" group-title="3 - České",Nova Sport 3
 http://185.188.188.237:5000/live/novasport3/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 4
+#EXTINF:-1 tvg-id="NovaSport4.sk" group-title="3 - České",Nova Sport 4
 http://185.188.188.237:5000/live/novasport4/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 5
+#EXTINF:-1 tvg-id="NovaSport5.sk" group-title="3 - České",Nova Sport 5
 http://185.188.188.237:5000/live/novasport5/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Nova Sport 6
+#EXTINF:-1 tvg-id="NovaSport6.sk" group-title="3 - České",Nova Sport 6
 http://185.188.188.233:80/NovaSport6/index.m3u8
-#EXTINF:-1 group-title="3 - České",Óčko
+#EXTINF:-1 tvg-id="Ocko.sk" group-title="3 - České",Óčko
 http://88.212.15.30/live/test_ocko/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Óčko Black
+#EXTINF:-1 tvg-id="OckoBlack.sk" group-title="3 - České",Óčko Black
 https://dash4.antik.sk/live/test_ocko_black/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Óčko Black (Alt.)
+#EXTINF:-1 tvg-id="OckoBlack.sk" group-title="3 - České",Óčko Black (alt.)
 http://88.212.15.30/live/test_ocko_black/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Óčko Expres
+#EXTINF:-1 tvg-id="OckoExpres.sk" group-title="3 - České",Óčko Expres
 http://88.212.15.30/live/test_ocko_expres/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Óčko Gold
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
-#EXTINF:-1 group-title="3 - České",Óčko Star
+#EXTINF:-1 tvg-id="OckoStar.sk" group-title="3 - České",Óčko Star
 http://88.212.15.30/live/test_ocko_star/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Premier Sport 1
+#EXTINF:-1 tvg-id="PREMIERSPORT1.sk" group-title="3 - České",Premier Sport 1
 http://45.129.141.180:9981/stream/channel/584e6d781e08d1eb35bf2ad1bd4b220c
-#EXTINF:-1 group-title="3 - České",Premier Sport 2
+#EXTINF:-1 tvg-id="PREMIERSPORT2.sk" group-title="3 - České",Premier Sport 2
 http://45.129.141.180:9981/stream/channel/af294e348a70d668c0ac1a9fcd983d18
 #EXTINF:-1 group-title="3 - České",Prima CZ
 http://88.212.15.30/live/prima_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima SK
+#EXTINF:-1 tvg-id="PrimaSK.sk" group-title="3 - České",Prima SK
 http://88.212.15.30/live/test_prima_plus_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima COOL SK
+#EXTINF:-1 tvg-id="PrimaCoolSK.sk" group-title="3 - České",Prima COOL SK
 http://88.212.15.30/live/test_prima_cool_hd_hevc_50/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima COOL SK (Alt.)
+#EXTINF:-1 tvg-id="PrimaCoolSK.sk" group-title="3 - České",Prima COOL SK (alt.)
 http://88.212.15.30/live/prima_cool_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima KRIMI CZ
+#EXTINF:-1 tvg-id="PrimaKRIMI.sk" group-title="3 - České",Prima KRIMI CZ
 http://88.212.15.30/live/test_prima_krimi_cz/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima KRIMI SK
+#EXTINF:-1 tvg-id="PrimaKRIMISK.sk" group-title="3 - České",Prima KRIMI SK
 http://88.212.15.30/live/prima_krimi_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima KRIMI SK (Alt.)
+#EXTINF:-1 tvg-id="PrimaKRIMISK.sk" group-title="3 - České",Prima KRIMI SK (alt.)
 http://88.212.15.50/live/test_prima_krimi_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima LOVE SK
+#EXTINF:-1 tvg-id="PrimaLoveSK.sk" group-title="3 - České",Prima LOVE SK
 http://88.212.15.30/live/prima_love_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima LOVE SK (Alt.)
+#EXTINF:-1 tvg-id="PrimaLoveSK.sk" group-title="3 - České",Prima LOVE SK (alt.)
 http://88.212.15.50/live/test_prima_love_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima MAX
+#EXTINF:-1 tvg-id="PrimaMax.sk" group-title="3 - České",Prima MAX
 http://88.212.15.30/live/test_prima_max_cz/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Prima SHOW
 http://88.212.15.30/live/test_prima_show_hevc_25p/playlist.m3u8
@@ -754,41 +754,41 @@ http://88.212.15.30/live/test_prima_show_hevc_25p/playlist.m3u8
 http://88.212.15.30/live/test_prima_star_hevc_25p/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Prima ZOOM
 http://88.212.15.30/live/test_prima_zoom_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Prima ZOOM (Alt.)
+#EXTINF:-1 group-title="3 - České",Prima ZOOM (alt.)
 http://88.212.15.30/live/prima_zoom_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Rebel
+#EXTINF:-1 tvg-id="Rebel.sk" group-title="3 - České",Rebel
 https://dash4.antik.sk/live/test_rebel/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Relax
+#EXTINF:-1 tvg-id="Relax.sk" group-title="3 - České",Relax
 https://dash4.antik.sk/live/test_relax/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Retro Music TV
+#EXTINF:-1 tvg-id="RETROMusicTV.sk" group-title="3 - České",Retro Music TV
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Seznam.cz TV
+#EXTINF:-1 tvg-id="SeznamCzTV.sk" group-title="3 - České",Seznam.cz TV
 http://88.212.15.30/live/test_seznam_hevc_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Spektrum
+#EXTINF:-1 tvg-id="Spektrum.sk" group-title="3 - České",Spektrum
 http://88.212.15.30/live/test_spektrum/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Spektrum Home
+#EXTINF:-1 tvg-id="SpektrumHome.sk" group-title="3 - České",Spektrum Home
 http://88.212.15.30/live/test_home_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Sport 1
+#EXTINF:-1 tvg-id="Sport1.sk" group-title="3 - České",Sport 1
 http://88.212.15.30/live/test_sport1_25p/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Sport 2
+#EXTINF:-1 tvg-id="Sport2.sk" group-title="3 - České",Sport 2
 http://88.212.15.30/live/test_sport_2/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Story4 Czechia
+#EXTINF:-1 tvg-id="Story4CZ.sk" group-title="3 - České",Story4 Czechia
 http://88.212.7.14/live/story_4_cze_atk/index.m3u8
-#EXTINF:-1 group-title="3 - České",TLC
+#EXTINF:-1 tvg-id="TLC.sk" group-title="3 - České",TLC
 http://88.212.15.30/live/test_tlc_1200_atk/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Travel Channel
+#EXTINF:-1 tvg-id="TravelChannel.sk" group-title="3 - České",Travel Channel
 http://88.212.15.30/live/test_travel_channel_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",TV Noe
+#EXTINF:-1 tvg-id="NoeTV.sk" group-title="3 - České",TV Noe
 https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",TV Noe (Alt.)
+#EXTINF:-1 tvg-id="NoeTV.sk" group-title="3 - České",TV Noe (alt.)
 http://88.212.15.50/live/test_noe_hevc/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",TV Noe+
 https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Viasat Explore
+#EXTINF:-1 tvg-id="ViasatExplore.sk" group-title="3 - České",Viasat Explore
 http://88.212.15.30/live/test_viasat_explore_atk_tv/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Viasat History
+#EXTINF:-1 tvg-id="ViasatHistory.sk" group-title="3 - České",Viasat History
 http://88.212.15.30/live/test_viasat_history_atk_tv/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",Viasat Nature
+#EXTINF:-1 tvg-id="ViasatNature.sk" group-title="3 - České",Viasat Nature
 http://88.212.15.30/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",Warner TV
 http://88.212.15.30/live/warner_tv/index.m3u8
@@ -978,7 +978,7 @@ http://88.212.7.14/live/viasat_film/index.m3u8
 #EXTINF:-1 group-title="Maďarské",BBC Earth HU
 http://88.212.7.14/live/bbce_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",BBC Earth HU (Alt.)
+#EXTINF:-1 group-title="Maďarské",BBC Earth HU (alt.)
 http://185.152.180.23:80/BBC_Earth_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Cinemax
@@ -993,7 +993,7 @@ http://141.94.193.53:80/Cool_HD/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Discovery Channel (Alt.)
+#EXTINF:-1 group-title="Maďarské",Discovery Channel (alt.)
 http://185.152.180.23:80/Discovery_Channel_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Dikh TV
@@ -1014,7 +1014,7 @@ http://141.94.193.53:80/EpicDramaHD/index.m3u8
 #EXTINF:-1 group-title="Maďarské",EuroNews HU
 http://185.152.180.23:80/Euronews_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",EuroNews HU (Alt.)
+#EXTINF:-1 group-title="Maďarské",EuroNews HU (alt.)
 http://141.94.193.53:80/EuroNews_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Eurosport 1
@@ -1041,7 +1041,7 @@ http://88.212.15.30/live/film_cafe/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Film Mania
 http://185.152.180.23:80/Film_Mania_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Film Mania (Alt.)
+#EXTINF:-1 group-title="Maďarské",Film Mania (alt.)
 http://141.94.193.53:80/Film_Mania_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",FilmBox+ comedy
@@ -1077,13 +1077,13 @@ http://141.94.193.53:80/HBO3_HD/index.m3u8
 #EXTINF:-1 group-title="Maďarské",HGTV
 http://88.212.7.14/live/hgtv_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",HGTV (Alt.)
+#EXTINF:-1 group-title="Maďarské",HGTV (alt.)
 http://185.152.180.23:80/HGTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Hír TV
 http://185.152.180.23:80/Hir_TV_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Hír TV (Alt.)
+#EXTINF:-1 group-title="Maďarské",Hír TV (alt.)
 http://141.94.193.53:80/HirTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",History
@@ -1251,7 +1251,7 @@ http://88.212.15.30/live/viasat6/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Viasat Explore
 http://185.152.180.23:80/Viasat_Explorer_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Viasat Explore (Alt.)
+#EXTINF:-1 group-title="Maďarské",Viasat Explore (alt.)
 http://141.94.193.53:80/Viasat_Explore_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Viasat Film
@@ -1279,13 +1279,13 @@ https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_720.m3u8
 #EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_720.m3u8
 
-#EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas (Alt.)
+#EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas (alt.)
 http://90.183.52.46:4000/play/a04i/index.m3u8
 
 #EXTINF:-1 group-title="Španielske",TVE Internacional Europe
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
 
-#EXTINF:-1 group-title="Španielske",TVE Internacional Europe (Alt.)
+#EXTINF:-1 group-title="Španielske",TVE Internacional Europe (alt.)
 http://90.183.52.46:4000/play/a04h/index.m3u8
 
 #EXTINF:-1 group-title="Španielske",TVE Star
@@ -1317,7 +1317,7 @@ http://90.183.52.46:4000/play/a04a/index.m3u8
 #EXTINF:-1 group-title="Talianske",Rai 1
 http://102.129.186.182:81/rai1/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai 1 (Alt.)
+#EXTINF:-1 group-title="Talianske",Rai 1 (alt.)
 https://dash4.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Talianske",Rai 2
@@ -1326,7 +1326,7 @@ http://102.129.186.182:81/rai2/index.m3u8
 #EXTINF:-1 group-title="Talianske",Rai 3
 http://102.129.186.182:81/rai3/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai 3 (Alt.)
+#EXTINF:-1 group-title="Talianske",Rai 3 (alt.)
 https://dash4.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Talianske",Rai 4
@@ -1359,7 +1359,7 @@ http://102.129.186.182:81/la5/index.m3u8
 #EXTINF:-1 group-title="Talianske",La 7
 http://102.129.186.182:81/la7/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",La 7 (Alt.)
+#EXTINF:-1 group-title="Talianske",La 7 (alt.)
 https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8
 
 #EXTINF:-1 group-title="Talianske",La 7 Cinema
@@ -1417,7 +1417,7 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
 #EXTINF:-1 group-title="Francúzske",France24
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 group-title="Francúzske",France24 (Alt.)
+#EXTINF:-1 group-title="Francúzske",France24 (alt.)
 https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 
 #EXTINF:-1 group-title="Francúzske",LCI
@@ -1512,7 +1512,7 @@ https://test06.mdn.ors.at/orf/orf1/qxb/manifest.m3u8
 #EXTINF:-1 group-title="Rakúske",ORF 2
 https://test06.mdn.ors.at/orf/orf2/qxb/manifest.m3u8
 
-#EXTINF:-1 group-title="Rakúske",ORF 2 (Alt.2)
+#EXTINF:-1 group-title="Rakúske",ORF 2 (alt.2)
 http://88.212.15.30/live/test_orf_zwei_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Rakúske",ORF 3
@@ -1537,7 +1537,7 @@ https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 #EXTINF:-1 group-title="Angličtina",CNN | USA
 http://88.212.15.30/live/test_cnn_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",CNN | USA (Alt.)
+#EXTINF:-1 group-title="Angličtina",CNN | USA (alt.)
 http://90.183.52.46:4000/play/a04b/index.m3u8
 
 #EXTINF:-1 group-title="Angličtina",Newsmax TV | USA
@@ -1567,7 +1567,7 @@ https://dash4.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Angličtina",Al Jazeera English | Qatar
 https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Al Jazeera English | Qatar (Alt.)
+#EXTINF:-1 group-title="Angličtina",Al Jazeera English | Qatar (alt.)
 https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
 
 #EXTINF:-1 group-title="Angličtina",NHK World Japan | Japan
@@ -1579,7 +1579,7 @@ https://dash4.antik.sk/live/test_arirang/playlist.m3u8
 #EXTINF:-1 group-title="Angličtina",CGTN English | China
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",CGTN English | China (Alt.)
+#EXTINF:-1 group-title="Angličtina",CGTN English | China (alt.)
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 
 #EXTINF:-1 group-title="Angličtina",RT Russia Today | Russia
@@ -1791,7 +1791,7 @@ https://dash4.antik.sk/live/test_armenia/playlist.m3u8
 #EXTINF:-1 group-title="RÔZNE 1",Arabský: Al Jazeera Arabic | Qatar
 https://dash4.antik.sk/live/test_aljazeera/playlist.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Arabský: Al Jazeera Arabic | Qatar (Alt.)
+#EXTINF:-1 group-title="RÔZNE 1",Arabský: Al Jazeera Arabic | Qatar (alt.)
 https://live-hls-apps-aja.getaj.net/AJA/01.m3u8
 
 #EXTINF:-1 group-title="RÔZNE 1",Arabský: BBC Arabic
@@ -1926,34 +1926,34 @@ https://dash4.antik.sk/live/test_locall/playlist.m3u8
 # Bieloruské kanály
 
 #EXTINF:-1 group-title="Bieloruské",НТВ Беларусь
-http://cdntv.online/hls/k9nmfxjv5wyr/779.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/779.m3u8
 
 #EXTINF:-1 group-title="Bieloruské",ОНТ
-http://cdntv.online/hls/k9nmfxjv5wyr/871.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/871.m3u8
 
 #EXTINF:-1 tvg-id="stv-by" group-title="Bieloruské",СТВ Беларусь
 https://edge51.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="belarus1" group-title="Bieloruské",Беларусь 1
-http://cdntv.online/hls/k9nmfxjv5wyr/997.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/997.m3u8
 
 #EXTINF:-1 tvg-id="belarus2" group-title="Bieloruské",Беларусь 2
-http://cdntv.online/hls/k9nmfxjv5wyr/771.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/771.m3u8
 
 #EXTINF:-1 tvg-id="belarus3" group-title="Bieloruské",Беларусь 3
-http://cdntv.online/hls/k9nmfxjv5wyr/1000.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1000.m3u8
 
 #EXTINF:-1 tvg-id="belarus3" group-title="Bieloruské",Беларусь 4 Витебск
 https://edge51.dc.beltelecom.by/vtv/_definst_/bt4.stream/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="belarus5" group-title="Bieloruské",Беларусь 5 (Sport)
-http://cdntv.online/hls/k9nmfxjv5wyr/1001.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1001.m3u8
 
 #EXTINF:-1 tvg-id="belarus24" group-title="Bieloruské",Беларусь 24
 http://ott-7.sevstar.net/belarus24/index.m3u8
 
 #EXTINF:-1 tvg-id="pervy-info-by" group-title="Bieloruské",Первый информационный
-http://cdntv.online/hls/k9nmfxjv5wyr/1946.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1946.m3u8
 
 
 
@@ -1962,7 +1962,7 @@ http://cdntv.online/hls/k9nmfxjv5wyr/1946.m3u8
 #EXTINF:-1 tvg-id="rossia1" group-title="Ruské federálne",Россия 1
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 
-#EXTINF:-1 tvg-id="rossia1" group-title="Ruské federálne",Россия 1 (Alt.)
+#EXTINF:-1 tvg-id="rossia1" group-title="Ruské federálne",Россия 1 (alt.)
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" group-title="Ruské federálne",Россия 24
@@ -1972,18 +1972,15 @@ https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 https://raw.githubusercontent.com/pptelevizor2025/ZZZ-Rossiya-K/main/Rossiya-K.m3u8
 
 #EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал
-http://cdntv.online/hls/k9nmfxjv5wyr/29.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/29.m3u8
 
-#EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал (Alt.)
-http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/tracks-v1a1l1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал (Alt.2)
-http://178.217.49.7/1/index.m3u8
+#EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал (alt.)
+https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="5kanal-ru" group-title="Ruské federálne",Пятый канал
-http://cdntv.online/hls/k9nmfxjv5wyr/2293.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/2293.m3u8
 
-#EXTINF:-1 tvg-id="5kanal-ru" group-title="Ruské federálne",Пятый канал (Alt.)
+#EXTINF:-1 tvg-id="5kanal-ru" group-title="Ruské federálne",Пятый канал (alt.)
 https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Пятый канал International
@@ -1992,14 +1989,14 @@ http://178.134.1.158:8081/5channel/index.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="Ruské federálne",НТВ
 https://cdn.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="ntv" group-title="Ruské federálne",НТВ (Alt.)
+#EXTINF:-1 tvg-id="ntv" group-title="Ruské federálne",НТВ (alt.)
 https://cdn.ntv.ru/ntv-msk/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="sts" group-title="Ruské federálne",СТС
-http://cdntv.online/hls/k9nmfxjv5wyr/1061.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1061.m3u8
 
 #EXTINF:-1 tvg-id="tnt" group-title="Ruské federálne",ТНТ
-http://cdntv.online/hls/k9nmfxjv5wyr/390.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/390.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",РЕН ТВ
 http://185.23.80.23:8080/REN/index.m3u8
@@ -2014,7 +2011,7 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",ТВ Центр
-http://cdntv.online/hls/k9nmfxjv5wyr/2076.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/2076.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Звезда
 http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
@@ -2023,16 +2020,16 @@ http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8?filter.tracks=v1v2v3a1
 
 #EXTINF:-1 tvg-id="piatnica" group-title="Ruské federálne",Пятница!
-http://cdntv.online/hls/k9nmfxjv5wyr/35.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/35.m3u8
 
 #EXTINF:-1 tvg-id="super" group-title="Ruské federálne",Суббота!
-http://cdntv.online/hls/k9nmfxjv5wyr/474.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/474.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Домашний
-http://cdntv.online/hls/k9nmfxjv5wyr/2077.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/2077.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",ТВ-3
-http://cdntv.online/hls/k9nmfxjv5wyr/1036.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1036.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Че!
 https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/tracks-v1a1l1/mono.ts.m3u8
@@ -2040,23 +2037,23 @@ https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/tracks-v1a1l1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="karusel" group-title="Ruské federálne",Карусель
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 
-#EXTINF:-1 tvg-id="karusel" group-title="Ruské federálne",Карусель (Alt.)
-http://cdntv.online/hls/k9nmfxjv5wyr/8.m3u8
+#EXTINF:-1 tvg-id="karusel" group-title="Ruské federálne",Карусель (alt.)
+https://cdntv.online/hls/k9nmfxjv5wyr/8.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Солнце
-http://cdntv.online/hls/k9nmfxjv5wyr/143.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/143.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч!
-http://cdntv.online/hls/k9nmfxjv5wyr/48.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/48.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч! Игра
-http://cdntv.online/hls/k9nmfxjv5wyr/383.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/383.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч! Страна
-http://cdntv.online/hls/k9nmfxjv5wyr/54.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/54.m3u8
 
 #EXTINF:-1 group-title="Ruské federálne",Матч! Боец
-http://cdntv.online/hls/k9nmfxjv5wyr/50.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/50.m3u8
 
 
 
@@ -2065,7 +2062,7 @@ http://cdntv.online/hls/k9nmfxjv5wyr/50.m3u8
 #EXTINF:-1 tvg-id="moskva-24" group-title="Ruské regionálne",Москва 24
 https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
 
-#EXTINF:-1 tvg-id="moskva-24" group-title="Ruské regionálne",Москва 24 (Alt.)
+#EXTINF:-1 tvg-id="moskva-24" group-title="Ruské regionálne",Москва 24 (alt.)
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 
 #EXTINF:-1 tvg-id="360-news" group-title="Ruské regionálne",360° Новости
@@ -2123,7 +2120,7 @@ https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 
 #EXTINF:-1 group-title="Ruské regionálne",Наша Сибирь
-http://cdntv.online/hls/k9nmfxjv5wyr/230.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/230.m3u8
 
 #EXTINF:-1 group-title="Ruské regionálne",Симферополь 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
@@ -2133,49 +2130,58 @@ https://simf.1tvcrimea.ru/simferopol24.m3u8
 # Ruské kanály - tematické - FILMY A SERIÁLY
 
 #EXTINF:-1 tvg-id="vip-premiere" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Премьера
-http://cdntv.online/hls/k9nmfxjv5wyr/106.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/106.m3u8
+
+#EXTINF:-1 tvg-id="vip-premiere" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Премьера (alt.)
+https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="vip-megahit" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Мегахит
-http://cdntv.online/hls/k9nmfxjv5wyr/105.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/105.m3u8
+
+#EXTINF:-1 tvg-id="vip-megahit" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Мегахит (alt.)
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000
-http://cdntv.online/hls/k9nmfxjv5wyr/410.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/410.m3u8
 
 #EXTINF:-1 tvg-id="domkino-premium" group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино Премиум
-http://cdntv.online/hls/k9nmfxjv5wyr/112.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/112.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Дом Кино
-http://cdntv.online/hls/k9nmfxjv5wyr/111.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/111.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Мосфильм Золотая коллекция
-http://cdntv.online/hls/k9nmfxjv5wyr/1095.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1095.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Наше Новое Кино
-http://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское
-http://cdntv.online/hls/k9nmfxjv5wyr/411.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/411.m3u8
 
 #EXTINF:-1 tvg-id="amedia-hit" group-title="Ruské tematické FILMY A SERIÁLY",Amedia Hit
-http://cdntv.online/hls/k9nmfxjv5wyr/499.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/499.m3u8
+
+#EXTINF:-1 tvg-id="amedia-hit" group-title="Ruské tematické FILMY A SERIÁLY",Amedia Hit (alt.)
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/tracks-v1a1a2l1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А1
-http://cdntv.online/hls/k9nmfxjv5wyr/109.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/109.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2
-http://cdntv.online/hls/k9nmfxjv5wyr/498.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/498.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2 (Alt.)
+#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",А2 (alt.)
 https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="tv1000-action" group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 action
-http://cdntv.online/hls/k9nmfxjv5wyr/409.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/409.m3u8
 
 #EXTINF:-1 tvg-id="vip-comedy" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Комедия
-http://cdntv.online/hls/k9nmfxjv5wyr/104.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/104.m3u8
 
 #EXTINF:-1 tvg-id="vip-serial" group-title="Ruské tematické FILMY A SERIÁLY",viju+ Сериал
-http://cdntv.online/hls/k9nmfxjv5wyr/107.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/107.m3u8
 
 #EXTINF:-1 tvg-id="ntv-serial" group-title="Ruské tematické FILMY A SERIÁLY",НТВ Сериал
 https://cdn.ntv.ru/th_serial/playlist.m3u8
@@ -2184,61 +2190,61 @@ https://cdn.ntv.ru/th_serial/playlist.m3u8
 https://cdn.ntv.ru/th_hit/playlist.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Русский Детектив
-http://cdntv.online/hls/k9nmfxjv5wyr/137.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/137.m3u8
 
 #EXTINF:-1 tvg-id="premialnoe" group-title="Ruské tematické FILMY A SERIÁLY",Премиальное
-http://cdntv.online/hls/k9nmfxjv5wyr/901.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/901.m3u8
 
 #EXTINF:-1 tvg-id="blokbaster" group-title="Ruské tematické FILMY A SERIÁLY",Блокбастер
-http://cdntv.online/hls/k9nmfxjv5wyr/1031.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1031.m3u8
 
 #EXTINF:-1 tvg-id="khit" group-title="Ruské tematické FILMY A SERIÁLY",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Киносемья
-http://cdntv.online/hls/k9nmfxjv5wyr/414.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/414.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Киномикс
 http://185.121.1.163:8083/Kinomiks/index.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Кинопоказ
-http://cdntv.online/hls/k9nmfxjv5wyr/904.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/904.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Родное кино
-http://cdntv.online/hls/k9nmfxjv5wyr/514.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/514.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Любимое Кино
-http://cdntv.online/hls/k9nmfxjv5wyr/1149.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1149.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Остросюжетное
-http://cdntv.online/hls/k9nmfxjv5wyr/902.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/902.m3u8
 
 #EXTINF:-1 tvg-id="prikluchenia-hd" group-title="Ruské tematické FILMY A SERIÁLY",Приключения
-http://cdntv.online/hls/k9nmfxjv5wyr/347.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/347.m3u8
 
 #EXTINF:-1 tvg-id="dushevnoe" group-title="Ruské tematické FILMY A SERIÁLY",Душевное
-http://cdntv.online/hls/k9nmfxjv5wyr/903.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/903.m3u8
 
 #EXTINF:-1 tvg-id="evrokino" group-title="Ruské tematické FILMY A SERIÁLY",Еврокино
-http://cdntv.online/hls/k9nmfxjv5wyr/113.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/113.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",НСТ
-http://cdntv.online/hls/k9nmfxjv5wyr/131.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/131.m3u8
 
 #EXTINF:-1 tvg-id="shokiruyushchee" group-title="Ruské tematické FILMY A SERIÁLY",Шокирующее
-http://cdntv.online/hls/k9nmfxjv5wyr/905.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/905.m3u8
 
 #EXTINF:-1 tvg-id="dorama" group-title="Ruské tematické FILMY A SERIÁLY",Дорама
-http://cdntv.online/hls/k9nmfxjv5wyr/1027.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1027.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Индийское кино
-http://cdntv.online/hls/k9nmfxjv5wyr/115.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/115.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Болливуд
-http://cdntv.online/hls/k9nmfxjv5wyr/418.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/418.m3u8
 
 #EXTINF:-1 tvg-id="nashe-muzhskoe" group-title="Ruské tematické FILMY A SERIÁLY",Наше Мужское
-http://cdntv.online/hls/k9nmfxjv5wyr/1029.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1029.m3u8
 
 #EXTINF:-1 tvg-id="smotrim-100-klassika" group-title="Ruské tematické FILMY A SERIÁLY",Смотрим 100% Классика
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
@@ -2253,33 +2259,33 @@ https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Cinema
-http://cdntv.online/hls/k9nmfxjv5wyr/1992.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1992.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Premiere
-http://cdntv.online/hls/k9nmfxjv5wyr/1989.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1989.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Comedy
-http://cdntv.online/hls/k9nmfxjv5wyr/1990.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1990.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Family
-http://cdntv.online/hls/k9nmfxjv5wyr/1988.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1988.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Rating
-http://cdntv.online/hls/k9nmfxjv5wyr/1987.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1987.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh VHS
-http://cdntv.online/hls/k9nmfxjv5wyr/1986.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1986.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Fantastic
-http://cdntv.online/hls/k9nmfxjv5wyr/1985.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1985.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Series
-http://cdntv.online/hls/k9nmfxjv5wyr/1984.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1984.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Horror
-http://cdntv.online/hls/k9nmfxjv5wyr/1993.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1993.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Adventure
-http://cdntv.online/hls/k9nmfxjv5wyr/1994.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1994.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Romantic
-http://cdntv.online/hls/k9nmfxjv5wyr/1995.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1995.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Thriller
-http://cdntv.online/hls/k9nmfxjv5wyr/1997.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1997.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Kids
-http://cdntv.online/hls/k9nmfxjv5wyr/1991.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1991.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Fresh Soviet
-http://cdntv.online/hls/k9nmfxjv5wyr/1983.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1983.m3u8
 
 
 
@@ -2298,28 +2304,28 @@ https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
 https://dash4.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",СТС Love
-http://cdntv.online/hls/k9nmfxjv5wyr/178.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/178.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",ТНТ4
-http://cdntv.online/hls/k9nmfxjv5wyr/28.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/28.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",В гостях у сказки
-http://cdntv.online/hls/k9nmfxjv5wyr/484.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/484.m3u8
 
 #EXTINF:-1 tvg-id="smotrim-100-detskoe" group-title="Ruské tematické RÔZNE",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Ностальгия
-http://cdntv.online/hls/k9nmfxjv5wyr/172.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/172.m3u8
 
 #EXTINF:-1 tvg-id="doktor" group-title="Ruské tematické RÔZNE",Доктор
 http://178.134.1.158:8081/doktor/index.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Кухня ТВ
-http://cdntv.online/hls/k9nmfxjv5wyr/336.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/336.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Food Time
-http://cdntv.online/hls/k9nmfxjv5wyr/519.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/519.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Усадьба ❌
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
@@ -2331,37 +2337,37 @@ https://cdn.ntv.ru/th_pravo/playlist.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",В мире животных
-http://cdntv.online/hls/k9nmfxjv5wyr/324.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/324.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Живая природа
-http://cdntv.online/hls/k9nmfxjv5wyr/449.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/449.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Зоопарк ❌
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",viju+ Планета
-http://cdntv.online/hls/k9nmfxjv5wyr/375.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/375.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Моя Планета
-http://cdntv.online/hls/k9nmfxjv5wyr/378.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/378.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Моя стихия ❌
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov" group-title="Ruské tematické RÔZNE",Охотник и рыболов
-http://cdntv.online/hls/k9nmfxjv5wyr/274.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/274.m3u8
 
 #EXTINF:-1 tvg-id="dikaya-oxota-hd" group-title="Ruské tematické RÔZNE",Дикая охота ❌
-http://cdntv.online/hls/k9nmfxjv5wyr/421.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/421.m3u8
 
 #EXTINF:-1 tvg-id="dikaya-rybalka-hd" group-title="Ruské tematické RÔZNE",Дикая рыбалка ❌
-http://cdntv.online/hls/k9nmfxjv5wyr/422.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/422.m3u8
 
 #EXTINF:-1 tvg-id="viasat-explore" group-title="Ruské tematické RÔZNE",viju Explore
-http://cdntv.online/hls/k9nmfxjv5wyr/373.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/373.m3u8
 
 #EXTINF:-1 tvg-id="viasat-history" group-title="Ruské tematické RÔZNE",viju History
-http://cdntv.online/hls/k9nmfxjv5wyr/374.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/374.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Наука
 https://vod.tuva.ru/nauka2/index.m3u8
@@ -2373,49 +2379,52 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="travel-adventure" group-title="Ruské tematické RÔZNE",Travel+Adventure
-http://cdntv.online/hls/k9nmfxjv5wyr/316.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/316.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Победа
-http://cdntv.online/hls/k9nmfxjv5wyr/379.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/379.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",viju+ sport
-http://cdntv.online/hls/k9nmfxjv5wyr/460.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/460.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",МУЗ-ТВ
-http://cdntv.online/hls/k9nmfxjv5wyr/2280.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/2280.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",РУ.ТВ
-http://flussonic.mkpnet.ru/tv-64b2c4ff13365817/tracks-v1a1/mono.ts.m3u8
+https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",РУ.ТВ (Alt.)
-http://cdntv.online/hls/k9nmfxjv5wyr/75.m3u8
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",РУ.ТВ (alt.)
+https://cdntv.online/hls/k9nmfxjv5wyr/75.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické RÔZNE",РУ.ТВ (Alt.2)
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",РУ.ТВ (alt.2)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=TQIM0or5sEptozooQcCfbQ&e=2090614602&scheme=https
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",FON Music
 https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Russian MusicBox
-http://cdntv.online/hls/k9nmfxjv5wyr/76.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/76.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Жара
-http://cdntv.online/hls/k9nmfxjv5wyr/989.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/399.m3u8
+
+#EXTINF:-1 group-title="Ruské tematické RÔZNE",Жара (alt.)
+https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Страна ТВ
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Bridge TV Русский хит
-http://cdntv.online/hls/k9nmfxjv5wyr/65.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/65.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Bridge TV Шлягер
-http://cdntv.online/hls/k9nmfxjv5wyr/1152.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/1152.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Шансон ТВ
 http://hls-shansontv.cdnvideo.ru/shansontv/shansontv-hd.smil/0864eaf681b5b554dd4814d8ad919378--shansontv--shansontv.sdp--playlist.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Жар Птица
-http://cdntv.online/hls/k9nmfxjv5wyr/470.m3u8
+https://cdntv.online/hls/k9nmfxjv5wyr/470.m3u8
 
 #EXTINF:-1 group-title="Ruské tematické RÔZNE",Радио Песни от всей души
 https://hls-01-povd.hostingradio.ru/povd/160/playlist.m3u8
