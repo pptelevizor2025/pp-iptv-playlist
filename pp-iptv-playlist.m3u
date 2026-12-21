@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.open-epg.com/files/slovakia.xml.gz,https://www.open-epg.com/files/china.xml.gz"
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/slovakia.xml.gz"
 
 # Akvárium
 
@@ -26,7 +26,7 @@ http://38.75.136.137:98/gslb/dsdqbv/wsjk.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
 http://69.30.245.50/live/wsjk.m3u8
 
-#EXTINF:-1 tvg-id="CCTV13.cn" group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❷ (Správy)
 http://74.91.26.218:82/live/cctv13hd.m3u8
@@ -592,7 +592,7 @@ http://88.212.15.30/live/test_cinemax2_hd_hevc/playlist.m3u8
 http://88.212.15.30/live/test_cnn_pirma_news/playlist.m3u8
 #EXTINF:-1 tvg-id="CrimeAndInvestigation.sk" group-title="3 - České",Crime and Investigation
 http://88.212.15.30/live/test_cai_hevc/playlist.m3u8
-#EXTINF:-1 group-title="3 - České",CS Film
+#EXTINF:-1 tvg-id="CSFilmCSHorror.sk" group-title="3 - České",CS Film | CS Horror
 http://88.212.15.93/live/test_cs_film_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="CSHistory.sk" group-title="3 - České",CS History
 http://88.212.15.30/live/test_cs_history_avc_25p/playlist.m3u8
