@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://www.open-epg.com/files/slovakia.xml.gz"
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/slovakia.xml.gz,https://www.open-epg.com/files/china.xml.gz"
 
 # Akvárium
 
@@ -26,7 +26,7 @@ http://38.75.136.137:98/gslb/dsdqbv/wsjk.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
 http://69.30.245.50/live/wsjk.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❷ (Správy)
 http://74.91.26.218:82/live/cctv13hd.m3u8
