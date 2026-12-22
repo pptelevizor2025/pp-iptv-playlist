@@ -960,7 +960,7 @@ http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Arena 4
 http://88.212.7.14/live/arena4/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",ATV
+#EXTINF:-1 tvg-id="ATV.sk" group-title="Maďarské",ATV
 http://88.212.15.30/live/test_atv_hungary_1200_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",ATV Spirit
@@ -1002,19 +1002,19 @@ http://88.212.15.30/live/dikh/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Disney Channel
 http://88.212.15.30/live/disney_channel_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Duna
+#EXTINF:-1 tvg-id="Duna.sk" group-title="Maďarské",Duna
 http://88.212.15.30/live/duna_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Duna World
+#EXTINF:-1 tvg-id="DunaWorld.sk" group-title="Maďarské",Duna World
 http://88.212.15.30/live/duna_world_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Epic Drama
 http://141.94.193.53:80/EpicDramaHD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",EuroNews HU
+#EXTINF:-1 tvg-id="EuronewsHU.sk" group-title="Maďarské",EuroNews HU
 http://185.152.180.23:80/Euronews_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",EuroNews HU (alt.)
+#EXTINF:-1 tvg-id="EuronewsHU.sk" group-title="Maďarské",EuroNews HU (alt.)
 http://141.94.193.53:80/EuroNews_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Eurosport 1
@@ -1026,7 +1026,7 @@ http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",EWTN/Bonum TV | Katolikus Televízió
 https://dash4.antik.sk/live/ewtn_bonum/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Fem3
+#EXTINF:-1 tvg-id="FEM3.sk" group-title="Maďarské",Fem3
 http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Film+
@@ -1080,10 +1080,10 @@ http://88.212.7.14/live/hgtv_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",HGTV (alt.)
 http://185.152.180.23:80/HGTV_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Hír TV
+#EXTINF:-1 tvg-id="HirTV.sk" group-title="Maďarské",Hír TV
 http://185.152.180.23:80/Hir_TV_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Hír TV (alt.)
+#EXTINF:-1 tvg-id="HirTV.sk" group-title="Maďarské",Hír TV (alt.)
 http://141.94.193.53:80/HirTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",History
@@ -1101,22 +1101,22 @@ http://88.212.15.30/live/jim_jam_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Jocky TV
 http://88.212.15.30/live/jocky/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Kölyökklub
+#EXTINF:-1 tvg-id="Kolyokklub.sk" group-title="Maďarské",Kölyökklub
 http://88.212.15.30/live/kolyokklub_atk/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Life TV
 http://88.212.15.30/live/lifetv/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",M1
+#EXTINF:-1 tvg-id="M1.sk" group-title="Maďarské",M1
 http://88.212.15.30/live/test_m_1_hungary_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",M2
+#EXTINF:-1 tvg-id="M2.sk" group-title="Maďarské",M2
 http://88.212.15.30/live/m2_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",M4 Sport
+#EXTINF:-1 tvg-id="M4Sport.sk" group-title="Maďarské",M4 Sport
 http://88.212.15.30/live/uatlmvixrr/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",M5
+#EXTINF:-1 tvg-id="M5.sk" group-title="Maďarské",M5
 http://88.212.15.30/live/test_m_5_hun_atk_1200/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Magyar Mozi TV
@@ -1134,7 +1134,7 @@ http://88.212.15.30/live/minimax_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Mozi+
 http://88.212.15.30/live/mozi_plusz/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Moziklub
+#EXTINF:-1 tvg-id="Moziklub.sk" group-title="Maďarské",Moziklub
 http://88.212.15.30/live/moziklub_atk/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Moziverzum
@@ -1143,7 +1143,7 @@ http://88.212.15.30/live/moziverzum/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Music Plus
 http://88.212.15.30/live/music_plus/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Muzsika TV
+#EXTINF:-1 tvg-id="MuzsikaTV.sk" group-title="Maďarské",Muzsika TV
 http://88.212.15.30/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",National Geographic
@@ -1173,22 +1173,22 @@ http://88.212.15.30/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 group-title="Maďarské",RTL Gold
 https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",RTL Három
+#EXTINF:-1 tvg-id="RTLHAROM.sk" group-title="Maďarské",RTL Három
 http://88.212.15.30/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",RTL Kettő
+#EXTINF:-1 tvg-id="RTLKETTO.sk" group-title="Maďarské",RTL Kettő
 http://88.212.15.30/live/test_rtl2_hungary_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",RTL Otthon
+#EXTINF:-1 tvg-id="RTLOTTHON.sk" group-title="Maďarské",RTL Otthon
 http://88.212.15.30/live/rtl_otthon_atk/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Sláger TV
+#EXTINF:-1 tvg-id="SlagerTVHU.sk" group-title="Maďarské",Sláger TV
 http://88.212.15.30/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Sorozat+
+#EXTINF:-1 tvg-id="SorozatPlus.sk" group-title="Maďarské",Sorozat+
 http://88.212.15.30/live/test_sorozat_hungary_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Sorozatklub
+#EXTINF:-1 tvg-id="Sorozatklub.sk" group-title="Maďarské",Sorozatklub
 http://88.212.15.30/live/sorozatklub_atk/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Spektrum
@@ -1212,7 +1212,7 @@ http://88.212.15.30/live/sport2_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Story4
 http://88.212.15.30/live/test_story_4_atk_1200/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Super TV2
+#EXTINF:-1 tvg-id="SuperTV2.sk" group-title="Maďarské",Super TV2
 http://88.212.15.30/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",TLC
@@ -1221,7 +1221,7 @@ http://88.212.15.30/live/tlc_hungary/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Travel Channel
 http://88.212.7.14/live/travel_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",TV2
+#EXTINF:-1 tvg-id="TV2.sk" group-title="Maďarské",TV2
 http://88.212.15.30/live/test_tv_2_hungary_1200_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",TV2 Comedy
@@ -1230,13 +1230,13 @@ http://88.212.15.30/live/tv2_comedy/index.m3u8
 #EXTINF:-1 group-title="Maďarské",TV2 Kids
 http://88.212.15.30/live/tv2_kids/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",TV2 Sef
+#EXTINF:-1 tvg-id="TV2Sef.sk" group-title="Maďarské",TV2 Sef
 http://88.212.15.30/live/test_lichi_tv_atk_tv/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",TV4
+#EXTINF:-1 tvg-id="TV4.sk" group-title="Maďarské",TV4
 http://88.212.15.30/live/test_tv_4_hun_atk_1200/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",TV Paprika
+#EXTINF:-1 tvg-id="TVPaprikaHU.sk" group-title="Maďarské",TV Paprika
 http://88.212.15.30/live/parpika_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Viasat 2
@@ -1276,16 +1276,16 @@ https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_720.m3u8
 #EXTINF:-1 group-title="Španielske",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_720.m3u8
 
-#EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas
+#EXTINF:-1 tvg-id="Canal24Horas.sk" group-title="Španielske",RTVE Canal 24 Horas
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_720.m3u8
 
-#EXTINF:-1 group-title="Španielske",RTVE Canal 24 Horas (alt.)
+#EXTINF:-1 tvg-id="Canal24Horas.sk" group-title="Španielske",RTVE Canal 24 Horas (alt.)
 http://90.183.52.46:4000/play/a04i/index.m3u8
 
-#EXTINF:-1 group-title="Španielske",TVE Internacional Europe
+#EXTINF:-1 tvg-id="TVEInternacional.sk" group-title="Španielske",TVE Internacional Europe
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
 
-#EXTINF:-1 group-title="Španielske",TVE Internacional Europe (alt.)
+#EXTINF:-1 tvg-id="TVEInternacional.sk" group-title="Španielske",TVE Internacional Europe (alt.)
 http://90.183.52.46:4000/play/a04h/index.m3u8
 
 #EXTINF:-1 group-title="Španielske",TVE Star
@@ -1314,19 +1314,19 @@ http://90.183.52.46:4000/play/a04a/index.m3u8
 
 # Talianske kanály
 
-#EXTINF:-1 group-title="Talianske",Rai 1
+#EXTINF:-1 tvg-id="RaiUno.sk" group-title="Talianske",Rai 1
 http://102.129.186.182:81/rai1/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai 1 (alt.)
+#EXTINF:-1 tvg-id="RaiUno.sk" group-title="Talianske",Rai 1 (alt.)
 https://dash4.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Talianske",Rai 2
 http://102.129.186.182:81/rai2/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai 3
+#EXTINF:-1 tvg-id="RaiTre.sk" group-title="Talianske",Rai 3
 http://102.129.186.182:81/rai3/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai 3 (alt.)
+#EXTINF:-1 tvg-id="RaiTre.sk" group-title="Talianske",Rai 3 (alt.)
 https://dash4.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Talianske",Rai 4
@@ -1335,7 +1335,7 @@ http://102.129.186.182:81/rai4/index.m3u8
 #EXTINF:-1 group-title="Talianske",Rai 5
 http://102.129.186.182:81/rai5/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai Italia
+#EXTINF:-1 tvg-id="RaiItalia.sk" group-title="Talianske",Rai Italia
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
 
 #EXTINF:-1 group-title="Talianske",Rai World Premium
@@ -1344,13 +1344,13 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 #EXTINF:-1 group-title="Talianske",Rai Movie
 http://102.129.186.182:81/raimovie/index.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai Storia
+#EXTINF:-1 tvg-id="RaiStoria.sk" group-title="Talianske",Rai Storia
 http://102.129.186.182:81/raistoria/index.m3u8
 
 #EXTINF:-1 group-title="Talianske",Rai Scuola
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 
-#EXTINF:-1 group-title="Talianske",Rai News 24
+#EXTINF:-1 tvg-id="RaiNews24.sk" group-title="Talianske",Rai News 24
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 group-title="Talianske",La 5
@@ -1414,10 +1414,10 @@ http://99.27.51.147:8080/TMC/index.m3u8
 #EXTINF:-1 group-title="Francúzske",TV5 Monde Europe
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
 
-#EXTINF:-1 group-title="Francúzske",France24
+#EXTINF:-1 group-title="Francúzske",France 24
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 group-title="Francúzske",France24 (alt.)
+#EXTINF:-1 group-title="Francúzske",France 24 (alt.)
 https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 
 #EXTINF:-1 group-title="Francúzske",LCI
@@ -1445,25 +1445,25 @@ https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
 #EXTINF:-1 group-title="Nemecké",Das Erste (ARD)
 https://dash4.antik.sk/live/test_ard_avc_25p/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",RTL
+#EXTINF:-1 tvg-id="RTL.sk" group-title="Nemecké",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",RTL 2
+#EXTINF:-1 tvg-id="RTLZwei.sk" group-title="Nemecké",RTL 2
 https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",RTL Nitro
+#EXTINF:-1 tvg-id="Nitro.sk" group-title="Nemecké",RTL Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",SAT.1
+#EXTINF:-1 tvg-id="Sat1.sk" group-title="Nemecké",SAT.1
 https://dash4.antik.sk/live/test_sat_eins_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",VOX
+#EXTINF:-1 tvg-id="VOX.sk" group-title="Nemecké",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",ProSieben
+#EXTINF:-1 tvg-id="ProSieben.sk" group-title="Nemecké",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",Kabel eins
+#EXTINF:-1 tvg-id="KabelEins.sk" group-title="Nemecké",Kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Nemecké",Arte
@@ -1487,13 +1487,13 @@ https://dash4.antik.sk/live/test_rbb_tizen/playlist.m3u8
 #EXTINF:-1 group-title="Nemecké",KiKA
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",Welt
+#EXTINF:-1 tvg-id="Welt.sk" group-title="Nemecké",Welt
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Nemecké",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Nemecké",Sixx
+#EXTINF:-1 tvg-id="SIXX.sk" group-title="Nemecké",Sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 
 #EXTINF:-1 group-title="Nemecké",SAT.1 Gold
@@ -1506,16 +1506,16 @@ https://dash4.antik.sk/live/test_ewtn_tizen/playlist.m3u8
 
 # RAKÚSKE
 
-#EXTINF:-1 group-title="Rakúske",ORF 1
+#EXTINF:-1 tvg-id="ORF1.sk" group-title="Rakúske",ORF 1
 https://test06.mdn.ors.at/orf/orf1/qxb/manifest.m3u8
 
-#EXTINF:-1 group-title="Rakúske",ORF 2
+#EXTINF:-1 tvg-id="ORF2.sk" group-title="Rakúske",ORF 2
 https://test06.mdn.ors.at/orf/orf2/qxb/manifest.m3u8
 
-#EXTINF:-1 group-title="Rakúske",ORF 2 (alt.2)
+#EXTINF:-1 tvg-id="ORF2.sk" group-title="Rakúske",ORF 2 (alt.2)
 http://88.212.15.30/live/test_orf_zwei_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="Rakúske",ORF 3
+#EXTINF:-1 tvg-id="ORFIII.sk" group-title="Rakúske",ORF 3
 https://test16.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
 
 #EXTINF:-1 group-title="Rakúske",ORF Sport
@@ -1534,73 +1534,76 @@ https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 
 # ANGLIČTINA
 
-#EXTINF:-1 group-title="Angličtina",CNN | USA
+#EXTINF:-1 tvg-id="CNN.sk" group-title="Angličtina",CNN | USA
 http://88.212.15.30/live/test_cnn_1200_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",CNN | USA (alt.)
+#EXTINF:-1 tvg-id="CNN.sk" group-title="Angličtina",CNN | USA (alt.)
 http://90.183.52.46:4000/play/a04b/index.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Newsmax TV | USA
+#EXTINF:-1 tvg-id="Newsmax.sk" group-title="Angličtina",Newsmax TV | USA
 https://dash4.antik.sk/live/test_newsmax_avc/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Sky News | UK
+#EXTINF:-1 tvg-id="SkyNews.sk" group-title="Angličtina",Sky News | UK
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",BBC News | UK
+#EXTINF:-1 tvg-id="BBCNews.sk" group-title="Angličtina",BBC News | UK
 https://dash4.antik.sk/live/test_bbc_world/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",BBC First | UK
+#EXTINF:-1 tvg-id="BBCFirst.sk" group-title="Angličtina",BBC First | UK
 http://88.212.15.30/live/bbc_first/index.m3u8
 
 #EXTINF:-1 group-title="Angličtina",Euronews | France
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",France 24 English | France
+#EXTINF:-1 tvg-id="France24.sk" group-title="Angličtina",France 24 English | France
 https://dash4.antik.sk/live/test_france24_eng/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",DW English | Germany
+#EXTINF:-1 tvg-id="DeutscheWelle.sk" group-title="Angličtina",DW English | Germany
 http://90.183.52.46:4000/play/a048/index.m3u8
 
-#EXTINF:-1 group-title="Angličtina",TRT World | Turkey
+#EXTINF:-1 tvg-id="TRTWorld.sk" group-title="Angličtina",TRT World | Turkey
 https://dash4.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Al Jazeera English | Qatar
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.sk" group-title="Angličtina",Al Jazeera English | Qatar
 https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Al Jazeera English | Qatar (alt.)
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.sk" group-title="Angličtina",Al Jazeera English | Qatar (alt.)
 https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
 
-#EXTINF:-1 group-title="Angličtina",NHK World Japan | Japan
+#EXTINF:-1 tvg-id="NHKWorldJapan.sk" group-title="Angličtina",NHK World Japan | Japan
 https://dash4.antik.sk/live/test_nhk/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Arirang TV | South Korea
+#EXTINF:-1 tvg-id="ArirangTV.sk" group-title="Angličtina",Arirang TV | South Korea
 https://dash4.antik.sk/live/test_arirang/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",CGTN English | China
+#EXTINF:-1 tvg-id="CGTN.sk" group-title="Angličtina",CGTN English | China
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",CGTN English | China (alt.)
+#EXTINF:-1 tvg-id="CGTN.sk" group-title="Angličtina",CGTN English | China (alt.)
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+
+#EXTINF:-1 tvg-id="CGTNDocumentary.sk" group-title="Angličtina",CGTN Documentary | China
+https://dash4.antik.sk/live/test_cgtn_doc/playlist.m3u8
 
 #EXTINF:-1 group-title="Angličtina",RT Russia Today | Russia
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 
-#EXTINF:-1 group-title="Angličtina",TVP World | Poland
+#EXTINF:-1 tvg-id="TVPWorld.sk" group-title="Angličtina",TVP World | Poland
 https://dash4.antik.sk/live/test_tvp_world/playlist.m3u8
 
 #EXTINF:-1 group-title="Angličtina",Telesur English | Venezuela
 http://90.183.52.46:4000/play/a05h/index.m3u8
 
-#EXTINF:-1 group-title="Angličtina",FightBox
+#EXTINF:-1 tvg-id="Fightbox.sk" group-title="Angličtina",FightBox
 http://88.212.15.50/live/test_fightbox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",DocuBox
+#EXTINF:-1 tvg-id="DocuBox.sk" group-title="Angličtina",DocuBox
 https://dash4.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Fast&FunBox
+#EXTINF:-1 tvg-id="FastAndFunBox.sk" group-title="Angličtina",Fast&FunBox
 https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",FashionBox
+#EXTINF:-1 tvg-id="FashionBox.sk" group-title="Angličtina",FashionBox
 https://dash4.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 group-title="Angličtina",Real Madrid TV
@@ -1612,13 +1615,13 @@ https://dash4.antik.sk/live/test_superyacht/playlist.m3u8
 #EXTINF:-1 group-title="Angličtina",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 
-#EXTINF:-1 group-title="Angličtina",English Club TV
+#EXTINF:-1 tvg-id="EnglishClubTV.sk" group-title="Angličtina",English Club TV
 https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
-#EXTINF:-1 group-title="Angličtina",LangLab
+#EXTINF:-1 tvg-id="LangLab.sk" group-title="Angličtina",LangLab
 https://dash4.antik.sk/live/langlabs/index.m3u8
 
-#EXTINF:-1 group-title="Angličtina",Lingo Toons
+#EXTINF:-1 tvg-id="LingoToons.sk" group-title="Angličtina",Lingo Toons
 https://dash4.antik.sk/live/lingotoons/index.m3u8
 
 
@@ -1779,10 +1782,10 @@ https://dash4.antik.sk/live/test_slo1_tizen/playlist.m3u8
 #EXTINF:-1 group-title="RÔZNE 1",Slovinsko: TV SLO 2
 https://dash4.antik.sk/live/test_slo2_tizen/playlist.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Poľsko: TVP Info
+#EXTINF:-1 tvg-id="TVPInfo.sk" group-title="RÔZNE 1",Poľsko: TVP Info
 https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Poľsko: TVP Polonia
+#EXTINF:-1 tvg-id="TVPPolonia.sk" group-title="RÔZNE 1",Poľsko: TVP Polonia
 https://dash4.antik.sk/live/test_tvp_polonia/playlist.m3u8
 
 #EXTINF:-1 group-title="RÔZNE 1",Arménsko: Armenia 1 TV
@@ -1803,22 +1806,22 @@ https://dash4.antik.sk/live/test_kitchen_tv/playlist.m3u8
 #EXTINF:-1 group-title="RÔZNE 1",Singapur: Channel 8 (Čínsky)
 https://cdn.qd.je/163189/ch8
 
-#EXTINF:-1 group-title="RÔZNE 1",Music Box Classic
+#EXTINF:-1 tvg-id="MusicBoxClassic.sk" group-title="RÔZNE 1",Music Box Classic
 http://88.212.15.30/live/mb_classic/index.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Music Box Dance
+#EXTINF:-1 tvg-id="MusicBoxDance.sk" group-title="RÔZNE 1",Music Box Dance
 http://88.212.15.30/live/mb_dance/index.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Music Box Hits
+#EXTINF:-1 tvg-id="MusicBoxHits.sk" group-title="RÔZNE 1",Music Box Hits
 http://88.212.15.30/live/mb_hits/index.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Music Box Sexy
+#EXTINF:-1 tvg-id="MusicBoxSexy.sk" group-title="RÔZNE 1",Music Box Sexy
 http://88.212.15.30/live/mb_sexy/index.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",360 TuneBox
+#EXTINF:-1 tvg-id="360TuneBox.sk" group-title="RÔZNE 1",360 TuneBox
 https://dash4.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 group-title="RÔZNE 1",Stingray iConcerts
+#EXTINF:-1 tvg-id="STINGRAYiConcerts.sk" group-title="RÔZNE 1",Stingray iConcerts
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 
 
@@ -2156,7 +2159,7 @@ https://cdntv.online/hls/k9nmfxjv5wyr/1095.m3u8
 #EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",Наше Новое Кино
 https://cdntv.online/hls/k9nmfxjv5wyr/132.m3u8
 
-#EXTINF:-1 group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское
+#EXTINF:-1 tvg-id="TV1000RusskoeKino.sk" group-title="Ruské tematické FILMY A SERIÁLY",viju TV1000 русское
 https://cdntv.online/hls/k9nmfxjv5wyr/411.m3u8
 
 #EXTINF:-1 tvg-id="amedia-hit" group-title="Ruské tematické FILMY A SERIÁLY",Amedia Hit
