@@ -470,6 +470,9 @@ http://88.212.15.30/live/test_joj_25p/playlist.m3u8
 #EXTVLCOPT:adaptive-use-access
 https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8
 
+#EXTINF:-1 tvg-id="JOJ24.sk" group-title="2 - Slovenské",JOJ 24 (alt.)
+http://176.65.153.99:3002/play/a01g/index.m3u8
+
 #EXTINF:-1 tvg-id="JOJCinema.sk" group-title="2 - Slovenské",JOJ Cinema
 http://88.212.15.30/live/test_joj_cinema_25p/playlist.m3u8
 
@@ -504,9 +507,9 @@ https://dash4.antik.sk/live/test_upnetwork/playlist.m3u8
 http://88.212.15.30/live/test_upnetwork/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Kanal1Sport.sk" group-title="2 - Slovenské",Kanal 1 Sport
-http://88.212.15.30/live/test_arenasport/playlist.m3u8
+http://176.65.153.99:3001/play/a018/index.m3u8
 
-#EXTINF:-1 tvg-id="Kanal1Xtra.sk" group-title="2 - Slovenské",Kanal 1 Xtra
+#EXTINF:-1 tvg-id="Kanal1Xtra.sk" group-title="2 - Slovenské",Kanal 1 Xtra ❌
 http://88.212.15.30/live/test_arenasport_dva/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ParkTV.sk" group-title="2 - Slovenské",Park TV
@@ -520,9 +523,6 @@ http://88.212.15.30/live/test_parpika_tv_sd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVDoktor.sk" group-title="2 - Slovenské",TV Doktor
 https://dash4.antik.sk/live/tv_doktor/index.m3u8
-
-#EXTINF:-1 tvg-id="TVDoktor.sk" group-title="2 - Slovenské",TV Doktor (alt.)
-https://live.tvdoktor.sk/high/index.m3u8
 
 #EXTINF:-1 tvg-id="FolklorikaTV.sk" group-title="2 - Slovenské",Folklorika Tv
 http://88.212.15.30/live/test_folklorika_atktv/playlist.m3u8
@@ -952,7 +952,7 @@ http://live.idnes.cz/slow/hrosi/playlist.m3u8
 # Maďarské kanály
 
 #EXTINF:-1 group-title="Maďarské",AMC
-http://141.94.193.53:80/AMC_HD/index.m3u8
+http://88.212.7.14/live/amc_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Animal Planet
 http://88.212.7.14/live/animal_hun/index.m3u8
@@ -969,7 +969,7 @@ http://88.212.15.30/live/test_atv_spirit/playlist.m3u8
 #EXTINF:-1 group-title="Maďarské",AXN
 http://88.212.15.30/live/axn_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",AXN Black
+#EXTINF:-1 group-title="Maďarské",AXN Black ❌
 http://141.94.193.53:80/axn_black/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",AXN Crime
@@ -981,13 +981,13 @@ http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",BBC Earth HU (alt.)
 http://185.152.180.23:80/BBC_Earth_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Cinemax
+#EXTINF:-1 group-title="Maďarské",Cinemax ❌
 http://141.94.193.53:80/Cinemax_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Cinemax 2
+#EXTINF:-1 group-title="Maďarské",Cinemax 2 ❌
 http://141.94.193.53:80/Cinemax_2_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",COOL
+#EXTINF:-1 group-title="Maďarské",COOL ❌
 http://141.94.193.53:80/Cool_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Discovery Channel
@@ -1008,14 +1008,11 @@ http://88.212.15.30/live/duna_hun/index.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.sk" group-title="Maďarské",Duna World
 http://88.212.15.30/live/duna_world_hun/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Epic Drama
+#EXTINF:-1 group-title="Maďarské",Epic Drama ❌
 http://141.94.193.53:80/EpicDramaHD/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsHU.sk" group-title="Maďarské",EuroNews HU
 http://185.152.180.23:80/Euronews_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="EuronewsHU.sk" group-title="Maďarské",EuroNews HU (alt.)
-http://141.94.193.53:80/EuroNews_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Eurosport 1
 http://88.212.7.14/live/esp1_hun/index.m3u8
@@ -1041,9 +1038,6 @@ http://88.212.15.30/live/film_cafe/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Film Mania
 http://185.152.180.23:80/Film_Mania_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Film Mania (alt.)
-http://141.94.193.53:80/Film_Mania_HD/index.m3u8
-
 #EXTINF:-1 group-title="Maďarské",FilmBox+ comedy
 http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
 
@@ -1065,13 +1059,13 @@ http://88.212.15.30/live/fn_hungary/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
 
-#EXTINF:-1 group-title="Maďarské",HBO
+#EXTINF:-1 group-title="Maďarské",HBO ❌
 http://141.94.193.53:80/HBO_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",HBO 2
+#EXTINF:-1 group-title="Maďarské",HBO 2 ❌
 http://141.94.193.53:80/HBO2_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",HBO 3
+#EXTINF:-1 group-title="Maďarské",HBO 3 ❌
 http://141.94.193.53:80/HBO3_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",HGTV
@@ -1082,9 +1076,6 @@ http://185.152.180.23:80/HGTV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HirTV.sk" group-title="Maďarské",Hír TV
 http://185.152.180.23:80/Hir_TV_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="HirTV.sk" group-title="Maďarské",Hír TV (alt.)
-http://141.94.193.53:80/HirTV_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",History
 http://88.212.15.30/live/history_hun/index.m3u8
@@ -1122,10 +1113,10 @@ http://88.212.15.30/live/test_m_5_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 group-title="Maďarské",Magyar Mozi TV
 http://88.212.15.30/live/mozi/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Match4
+#EXTINF:-1 group-title="Maďarské",Match4 ❌
 http://141.94.193.53:80/Match4_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",MAX 4
+#EXTINF:-1 group-title="Maďarské",MAX 4 ❌
 http://141.94.193.53:80/MAX4_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Minimax
@@ -1251,16 +1242,13 @@ http://88.212.15.30/live/viasat6/index.m3u8
 #EXTINF:-1 group-title="Maďarské",Viasat Explore
 http://185.152.180.23:80/Viasat_Explorer_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Viasat Explore (alt.)
-http://141.94.193.53:80/Viasat_Explore_HD/index.m3u8
-
 #EXTINF:-1 group-title="Maďarské",Viasat Film
 http://88.212.15.30/live/viasat_film/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Viasat History
+#EXTINF:-1 group-title="Maďarské",Viasat History ❌
 http://141.94.193.53:80/Viasat_History_HD/index.m3u8
 
-#EXTINF:-1 group-title="Maďarské",Viasat Nature
+#EXTINF:-1 group-title="Maďarské",Viasat Nature ❌
 http://141.94.193.53:80/Viasat_Nature_HD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Zenebutik
