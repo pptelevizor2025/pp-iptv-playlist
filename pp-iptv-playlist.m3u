@@ -308,13 +308,13 @@ http://38.75.136.137:98/gslb/dsdqbv/gxwshd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",Guizhou TV 贵州卫视
 http://38.75.136.137:98/gslb/dsdqbv/gzwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hainan TV 海南卫视
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Hainan TV 海南卫视 ○
 http://204.12.221.218:8181/3m1080p/lyws.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",Harbin Comprehensive News Channel 哈尔滨新闻综合频道 (Správy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Harbin Comprehensive News Channel 哈尔滨新闻综合频道 (Správy) ○
 http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",Harbin Movie Channel 哈尔滨影视频道 (Filmy)
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",Harbin Movie Channel 哈尔滨影视频道 (Filmy) ○
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",Hebei TV 河北卫视
@@ -470,7 +470,7 @@ http://88.212.15.30/live/test_joj_25p/playlist.m3u8
 #EXTVLCOPT:adaptive-use-access
 https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8
 
-#EXTINF:-1 tvg-id="JOJ24.sk" group-title="2 - Slovenské",JOJ 24 (alt.)
+#EXTINF:-1 tvg-id="JOJ24.sk" group-title="2 - Slovenské",JOJ 24 (alt.) ○
 http://176.65.153.99:3002/play/a01g/index.m3u8
 
 #EXTINF:-1 tvg-id="JOJCinema.sk" group-title="2 - Slovenské",JOJ Cinema
@@ -506,7 +506,7 @@ https://dash4.antik.sk/live/test_upnetwork/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1 (alt.)
 http://88.212.15.30/live/test_upnetwork/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Kanal1Sport.sk" group-title="2 - Slovenské",Kanal 1 Sport
+#EXTINF:-1 tvg-id="Kanal1Sport.sk" group-title="2 - Slovenské",Kanal 1 Sport ○
 http://176.65.153.99:3001/play/a018/index.m3u8
 
 #EXTINF:-1 tvg-id="Kanal1Xtra.sk" group-title="2 - Slovenské",Kanal 1 Xtra ❌
@@ -578,8 +578,14 @@ http://88.212.15.30/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
 http://88.212.15.30/live/test_barrandov/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.sk" group-title="3 - České",BBC Earth CZ
 http://88.212.15.30/live/test_bbc_eartch_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="CANALPlus.sk" group-title="3 - České",Canal+ ○
+http://176.65.153.99:3001/play/a01p/index.m3u8
 #EXTINF:-1 tvg-id="CANALPlusAction.sk" group-title="3 - České",Canal+ Action
 http://185.188.188.237:5000/live/canalaction/playlist.m3u8
+#EXTINF:-1 tvg-id="CANALPlusClassics.sk" group-title="3 - České",Canal+ Classics ○
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 tvg-id="CANALPlusDrama.sk" group-title="3 - České",Canal+ Drama ○
+http://176.65.153.99:3002/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.sk" group-title="3 - České",Cartoon Network
 https://dash4.antik.sk/live/test_cartoon_network_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.sk" group-title="3 - České",Cartoonito
@@ -636,6 +642,10 @@ http://185.188.188.237:5000/live/eurosport2/playlist.m3u8
 http://88.212.15.30/live/esp_4k_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmPlus.sk" group-title="3 - České",Film+
 http://88.212.15.30/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmEurope.sk" group-title="3 - České",Film Europe ○
+http://176.65.153.99:3001/play/a01c/index.m3u8
+#EXTINF:-1 tvg-id="FilmEuropePlus.sk" group-title="3 - České",Film Europe+ ○
+http://176.65.153.99:3002/play/a00t/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.sk" group-title="3 - České",Filmbox+ one
 http://88.212.15.30/live/test_filmbox/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.sk" group-title="3 - České",FilmBox+ festival
@@ -784,12 +794,16 @@ https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/playlist.m3u8
 http://88.212.15.50/live/test_noe_hevc/playlist.m3u8
 #EXTINF:-1 group-title="3 - České",TV Noe+
 https://n105.quickmedia.tv/noetvplus/live/noetvplus/Shz3_1_1/playlist.m3u8
+#EXTINF:-1 tvg-id="ViasatEpicDrama.sk" group-title="3 - České",Viasat Epic Drama ○
+http://176.65.153.99:3001/play/a00r/index.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.sk" group-title="3 - České",Viasat Explore
 http://88.212.15.30/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.sk" group-title="3 - České",Viasat History
 http://88.212.15.30/live/test_viasat_history_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.sk" group-title="3 - České",Viasat Nature
 http://88.212.15.30/live/test_viasat_nature_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ViasatTrueCrime.sk" group-title="3 - České",Viasat True Crime ○
+http://176.65.153.99:3001/play/a00j/index.m3u8
 #EXTINF:-1 group-title="3 - České",Warner TV
 http://88.212.15.30/live/warner_tv/index.m3u8
 
@@ -1007,9 +1021,6 @@ http://88.212.15.30/live/duna_hun/index.m3u8
 
 #EXTINF:-1 tvg-id="DunaWorld.sk" group-title="Maďarské",Duna World
 http://88.212.15.30/live/duna_world_hun/index.m3u8
-
-#EXTINF:-1 group-title="Maďarské",Epic Drama ❌
-http://141.94.193.53:80/EpicDramaHD/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsHU.sk" group-title="Maďarské",EuroNews HU
 http://185.152.180.23:80/Euronews_HD/index.m3u8
@@ -1238,6 +1249,9 @@ http://88.212.15.30/live/viasat3/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Viasat 6
 http://88.212.15.30/live/viasat6/index.m3u8
+
+#EXTINF:-1 group-title="Maďarské",Viasat Epic Drama ❌
+http://141.94.193.53:80/EpicDramaHD/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Viasat Explore
 http://185.152.180.23:80/Viasat_Explorer_HD/index.m3u8
