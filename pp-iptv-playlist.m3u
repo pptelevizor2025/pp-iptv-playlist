@@ -80,7 +80,7 @@ http://38.75.136.137:98/gslb/dsdqbv/nxss.m3u8?auth=test20251009
 http://69.30.245.50/live/nxss.m3u8
 
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",███████████████████████████
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-1 综合 ❶ (Všeobecný)
@@ -248,7 +248,7 @@ http://38.75.136.137:98/gslb/dsdqbv/chchd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",优漫卡通 ❶ (Youman Kreslené filmy)
 http://38.75.136.137:98/gslb/dsdqbv/ymkt.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",███████████████████████████
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",Beijing TV 北京卫视 ❶
@@ -284,7 +284,7 @@ http://38.75.136.137:98/gslb/dsdqbv/szwshd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",Shandong TV 山东卫视 ❶
 http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",███████████████████████████
+#EXTINF:-1 group-title="1 - Čínske 中国电视台",▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",Anhui TV 安徽卫视
@@ -414,6 +414,9 @@ https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 
 # 2 - Slovenské kanály
 
+#EXTINF:-1 group-title="2 - Slovenské",▒▒▒ DETSKÉ + HAHA TV ▒▒▒▒▒▒
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+
 #EXTINF:-1 tvg-id="Jojko.sk" group-title="2 - Slovenské",Jojko
 http://88.212.15.30/live/test_jojko_25p/playlist.m3u8
 
@@ -432,20 +435,14 @@ http://88.212.15.30/live/test_lala_25p/playlist.m3u8
 #EXTINF:-1 group-title="2 - Slovenské",Haha TV
 https://dash4.antik.sk/live/test_haha_tv/playlist.m3u8
 
+#EXTINF:-1 group-title="2 - Slovenské",▒▒▒ HLAVNÉ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+
 #EXTINF:-1 tvg-id="Jednotka.sk" group-title="2 - Slovenské",Jednotka STV 1
 http://88.212.15.30/live/test_jednotka_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Dvojka.sk" group-title="2 - Slovenské",Dvojka STV 2
 http://88.212.15.30/live/test_dvojka_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RTVSSport.sk" group-title="2 - Slovenské",RTVS Šport
-http://88.212.15.30/live/test_rtvs_sport_hevc/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RTVS24.sk" group-title="2 - Slovenské",RTVS:24
-http://88.212.15.30/live/test_trojka_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TA3.sk" group-title="2 - Slovenské",TA3
-http://88.212.15.30/live/test_ta3_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Markiza.sk" group-title="2 - Slovenské",Markíza
 http://88.212.15.30/live/test_markiza_25p/playlist.m3u8
@@ -453,14 +450,14 @@ http://88.212.15.30/live/test_markiza_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="MarkizaPlus1.sk" group-title="2 - Slovenské",Markíza ⁺¹
 http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MarkizaKlasik.sk" group-title="2 - Slovenské",Markíza Klasik
+https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
+
 #EXTINF:-1 tvg-id="MarkizaKrimi.sk" group-title="2 - Slovenské",Markíza Krimi
 http://88.212.15.30/live/test_markiza_krimi_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MarkizaKrimi.sk" group-title="2 - Slovenské",Markíza Krimi ᴬᴸᵀ
 https://cdnsk003.panaccess.com/local/Markiza_krimi/index.m3u8
-
-#EXTINF:-1 tvg-id="MarkizaKlasik.sk" group-title="2 - Slovenské",Markíza Klasik
-https://cdnsk003.panaccess.com/local/Markiza_Klasik/index.m3u8
 
 #EXTINF:-1 tvg-id="Dajto.sk" group-title="2 - Slovenské",Dajto
 http://88.212.15.30/live/test_dajto_25p/playlist.m3u8
@@ -471,6 +468,36 @@ http://88.212.15.30/live/test_doma_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="JOJ.sk" group-title="2 - Slovenské",JOJ
 http://88.212.15.30/live/test_joj_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="JOJPlus.sk" group-title="2 - Slovenské",JOJ Plus
+http://88.212.15.30/live/test_pluska_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JOJKRIMI.sk" group-title="2 - Slovenské",JOJ Krimi
+http://88.212.15.30/live/test_wau_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JOJSvet.sk" group-title="2 - Slovenské",JOJ Svet
+http://88.212.15.30/live/test_joj_svet/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JOJCinema.sk" group-title="2 - Slovenské",JOJ Cinema ᶜᶻ
+http://88.212.15.30/live/test_joj_cinema_25p/playlist.m3u8
+
+#EXTINF:-1 group-title="2 - Slovenské",JOJ Family ᶜᶻ
+http://88.212.15.30/live/test_joj_family_hevc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1
+https://dash4.antik.sk/live/test_upnetwork/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1 ᴬᴸᵀ
+http://88.212.15.30/live/test_upnetwork/playlist.m3u8
+
+#EXTINF:-1 group-title="2 - Slovenské",▒▒▒ SPRÁVY ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+
+#EXTINF:-1 tvg-id="RTVS24.sk" group-title="2 - Slovenské",RTVS:24
+http://88.212.15.30/live/test_trojka_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TA3.sk" group-title="2 - Slovenské",TA3
+http://88.212.15.30/live/test_ta3_25p/playlist.m3u8
+
 #EXTINF:-1 tvg-id="JOJ24.sk" group-title="2 - Slovenské",JOJ 24 ○
 http://176.65.153.99:3002/play/a01g/index.m3u8
 
@@ -479,20 +506,11 @@ http://176.65.153.99:3002/play/a01g/index.m3u8
 #EXTVLCOPT:adaptive-use-access
 https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8
 
-#EXTINF:-1 tvg-id="JOJCinema.sk" group-title="2 - Slovenské",JOJ Cinema
-http://88.212.15.30/live/test_joj_cinema_25p/playlist.m3u8
+#EXTINF:-1 group-title="2 - Slovenské",▒▒▒ ŠPORT ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 group-title="2 - Slovenské",JOJ Family
-http://88.212.15.30/live/test_joj_family_hevc_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="JOJKRIMI.sk" group-title="2 - Slovenské",JOJ Krimi
-http://88.212.15.30/live/test_wau_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="JOJPlus.sk" group-title="2 - Slovenské",JOJ Plus
-http://88.212.15.30/live/test_pluska_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="JOJSvet.sk" group-title="2 - Slovenské",JOJ Svet
-http://88.212.15.30/live/test_joj_svet/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVSSport.sk" group-title="2 - Slovenské",RTVS Šport
+http://88.212.15.30/live/test_rtvs_sport_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JOJSport.sk" group-title="2 - Slovenské",JOJ Šport
 http://88.212.15.30/live/test_joj_sport_hd_hevc/playlist.m3u8
@@ -500,29 +518,14 @@ http://88.212.15.30/live/test_joj_sport_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="JOJSport2.sk" group-title="2 - Slovenské",JOJ Šport 2
 http://88.212.15.30/live/joj_sport_2_avc/index.m3u8
 
-#EXTINF:-1 tvg-id="TVLUX.sk" group-title="2 - Slovenské",TV Lux
-https://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVLUX.sk" group-title="2 - Slovenské",TV Lux ᴬᴸᵀ
-http://88.212.15.50/live/test_lux_hevc/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1
-https://dash4.antik.sk/live/test_upnetwork/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal1.sk" group-title="2 - Slovenské",Kanal 1 ᴬᴸᵀ
-http://88.212.15.30/live/test_upnetwork/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Kanal1Sport.sk" group-title="2 - Slovenské",Kanal 1 Sport ○
 http://176.65.153.99:3001/play/a018/index.m3u8
 
-#EXTINF:-1 tvg-id="Kanal1Xtra.sk" group-title="2 - Slovenské",Kanal 1 Xtra ❌
+#EXTINF:-1 group-title="2 - Slovenské",Kanal 1 Xtra ❌
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
-#EXTINF:-1 tvg-id="ParkTV.sk" group-title="2 - Slovenské",Park TV
-https://dash4.antik.sk/live/test_park_tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkveleTV.sk" group-title="2 - Slovenské",Skvelé TV
-https://dash4.antik.sk/live/test_skvele_tv_fhd/playlist.m3u8
+#EXTINF:-1 group-title="2 - Slovenské",▒▒▒ RÔZNE ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 
 #EXTINF:-1 tvg-id="TVPaprika.sk" group-title="2 - Slovenské",TV Paprika (SK/CZ)
 http://88.212.15.30/live/test_parpika_tv_sd_hevc/playlist.m3u8
@@ -530,7 +533,25 @@ http://88.212.15.30/live/test_parpika_tv_sd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="TVDoktor.sk" group-title="2 - Slovenské",TV Doktor
 https://dash4.antik.sk/live/tv_doktor/index.m3u8
 
-#EXTINF:-1 tvg-id="FolklorikaTV.sk" group-title="2 - Slovenské",Folklorika Tv
+#EXTINF:-1 tvg-id="ParkTV.sk" group-title="2 - Slovenské",Park TV
+https://dash4.antik.sk/live/test_park_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SkveleTV.sk" group-title="2 - Slovenské",Skvelé TV
+https://dash4.antik.sk/live/test_skvele_tv_fhd/playlist.m3u8
+
+#EXTINF:-1 group-title="2 - Slovenské",NR SR
+https://dash4.antik.sk/live/test_nrsr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVLUX.sk" group-title="2 - Slovenské",TV Lux
+https://stream.tvlux.sk/luxtv/luxtv-livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVLUX.sk" group-title="2 - Slovenské",TV Lux ᴬᴸᵀ
+http://88.212.15.50/live/test_lux_hevc/playlist.m3u8
+
+#EXTINF:-1 group-title="2 - Slovenské",▒▒▒ HUDOBNÉ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+
+#EXTINF:-1 tvg-id="FolklorikaTV.sk" group-title="2 - Slovenské",Folklorika TV
 http://88.212.15.30/live/test_folklorika_atktv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Senzi.sk" group-title="2 - Slovenské",Senzi
@@ -550,9 +571,6 @@ https://dash4.antik.sk/live/tanecnesutaze/index.m3u8
 
 #EXTINF:-1 group-title="2 - Slovenské",Tanečné súťaže ᴬᴸᵀ
 http://88.212.15.30/live/tanecnesutaze/index.m3u8
-
-#EXTINF:-1 group-title="2 - Slovenské",NR SR
-https://dash4.antik.sk/live/test_nrsr/playlist.m3u8
 
 
 
@@ -1045,7 +1063,7 @@ http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 group-title="Maďarské",EWTN/Bonum TV | Katolikus Televízió
 https://dash4.antik.sk/live/ewtn_bonum/index.m3u8
 
-#EXTINF:-1 tvg-id="FEM3.sk" group-title="Maďarské",Fem3
+#EXTINF:-1 tvg-id="FEM3.sk" group-title="Maďarské",Fem 3
 http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Film+
@@ -1224,9 +1242,6 @@ http://88.212.15.30/live/sport2_hun/index.m3u8
 
 #EXTINF:-1 group-title="Maďarské",Story 4
 http://88.212.15.30/live/test_story_4_atk_1200/playlist.m3u8
-
-#EXTINF:-1 group-title="Maďarské",Story 4 ᴴᵁ ᶜᶻ ○
-http://176.65.153.99:3001/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="SuperTV2.sk" group-title="Maďarské",Super TV2
 http://88.212.15.30/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
@@ -1765,6 +1780,9 @@ http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
 #EXTINF:-1 group-title="RÔZNE 1",Bosna: Televizija 5
 https://balkanmedia.dynu.net/hls/tv5web.m3u8
 
+#EXTINF:-1 group-title="RÔZNE 1",Srbsko: Kitchen TV
+https://dash4.antik.sk/live/test_kitchen_tv/playlist.m3u8
+
 #EXTINF:-1 group-title="RÔZNE 1",Srbsko: RTS 1
 http://109.206.96.209:80/rts1_72h/index.m3u8
 
@@ -1812,9 +1830,6 @@ https://live-hls-apps-aja.getaj.net/AJA/01.m3u8
 
 #EXTINF:-1 group-title="RÔZNE 1",Arabský: BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/t=3840/v=pv14/b=5070016/main.m3u8
-
-#EXTINF:-1 group-title="RÔZNE 1",Balkánsky: Kitchen TV
-https://dash4.antik.sk/live/test_kitchen_tv/playlist.m3u8
 
 #EXTINF:-1 group-title="RÔZNE 1",Singapur: Channel 8 (Čínsky)
 https://cdn.qd.je/163189/ch8
