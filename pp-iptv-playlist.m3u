@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.open-epg.com/files/slovakia.xml.gz"
+#EXTM3U x-tvg-url="https://www.open-epg.com/generate/sW79Ae7v2q.xml.gz"
 
 # Akvárium
 
@@ -26,14 +26,14 @@ http://38.75.136.137:98/gslb/dsdqbv/wsjk.m3u8?auth=test20251009
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-卫生健康 ❸ (Zdravie a životný štýl)
 http://69.30.245.50/live/wsjk.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❶ (Správy)
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❷ (Správy)
+#EXTINF:-1 tvg-id="CCTV13.cn" group-title="1 - Čínske 中国电视台",CCTV-13 新闻 ❷ (Správy)
 http://74.91.26.218:82/live/cctv13hd.m3u8
 
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❶ (Dokumentárny)
+#EXTINF:-1 tvg-id="CCTV9.cn" group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❶ (Dokumentárny)
 http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❷ (Dokumentárny)
+#EXTINF:-1 tvg-id="CCTV9.cn" group-title="1 - Čínske 中国电视台",CCTV-9 纪录 ❷ (Dokumentárny)
 http://74.91.26.218:82/live/cctv9hd.m3u8
 
 #EXTINF:-1 group-title="1 - Čínske 中国电视台",CCTV-10 科教 ❶ (Veda a vzdelávanie)
@@ -1965,7 +1965,7 @@ https://cdntv.online/hls/k9nmfxjv5wyr/871.m3u8
 #EXTINF:-1 tvg-id="stv-by" group-title="Bieloruské",СТВ Беларусь
 https://edge51.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="belarus1" group-title="Bieloruské",Беларусь 1
+#EXTINF:-1 tvg-id="Belarus1.ru" tvg-id="belarus1" group-title="Bieloruské",Беларусь 1
 https://cdntv.online/hls/k9nmfxjv5wyr/997.m3u8
 
 #EXTINF:-1 tvg-id="belarus2" group-title="Bieloruské",Беларусь 2
@@ -1990,10 +1990,10 @@ https://cdntv.online/hls/k9nmfxjv5wyr/1946.m3u8
 
 # Ruské kanály - federálne
 
-#EXTINF:-1 tvg-id="rossia1" group-title="Ruské federálne",Россия 1
+#EXTINF:-1 tvg-id="Rossia1.ru" group-title="Ruské federálne",Россия 1
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 
-#EXTINF:-1 tvg-id="rossia1" group-title="Ruské federálne",Россия 1 ᴬᴸᵀ
+#EXTINF:-1 tvg-id="Rossia1.ru" group-title="Ruské federálne",Россия 1 ᴬᴸᵀ
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 
 #EXTINF:-1 tvg-id="Russia1.ru@Plus1" group-title="Ruské federálne",Россия 1 ⁺¹ ᴸ
@@ -2008,10 +2008,10 @@ https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
 #EXTINF:-1 tvg-id="kultura" group-title="Ruské federálne",Россия К
 https://raw.githubusercontent.com/pptelevizor2025/ZZZ-Rossiya-K/main/Rossiya-K.m3u8
 
-#EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал
+#EXTINF:-1 tvg-id="PervyjKanal.ru" group-title="Ruské federálne",Первый канал
 https://cdntv.online/hls/k9nmfxjv5wyr/29.m3u8
 
-#EXTINF:-1 tvg-id="pervy" group-title="Ruské federálne",Первый канал ᴬᴸᵀ
+#EXTINF:-1 tvg-id="PervyjKanal.ru" group-title="Ruské federálne",Первый канал ᴬᴸᵀ
 https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/tracks-v1a1l1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="5kanal-ru" group-title="Ruské federálne",Пятый канал
